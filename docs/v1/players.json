@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-11-29T21:41:29Z",
+  "updated": "2026-12-01T04:34:26Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -1222,7 +1222,7 @@
    "team": "caldas",
    "position": "MF",
    "shirt_number": 23,
-   "age": 27,
+   "age": 28,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "andres-colorado"
   },
@@ -2442,15 +2442,6 @@
    "id": "teun-wilke"
   },
   {
-   "name": "Wuilker Fariñez",
-   "team": "internacional-bogota",
-   "position": "GK",
-   "shirt_number": 1,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "wuilker-farinez"
-  },
-  {
    "name": "Juan Carrasco",
    "team": "internacional-bogota",
    "position": "GK",
@@ -3261,15 +3252,6 @@
    "id": "luis-miranda"
   },
   {
-   "name": "Luis Marimón",
-   "team": "llaneros",
-   "position": "FW",
-   "shirt_number": 11,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
-   "id": "luis-marimon"
-  },
-  {
    "name": "Yorleys Mena",
    "team": "llaneros",
    "position": "FW",
@@ -3286,15 +3268,6 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
    "id": "kevin-rincon"
-  },
-  {
-   "name": "Jhon Vásquez",
-   "team": "llaneros",
-   "position": "FW",
-   "shirt_number": 95,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
-   "id": "jhon-vasquez"
   },
   {
    "name": "Salvador Ichazo",
@@ -4363,7 +4336,7 @@
    "team": "pereira",
    "position": "DF",
    "shirt_number": 30,
-   "age": 26,
+   "age": 27,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "tobias-bovone"
   },

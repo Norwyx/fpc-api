@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-11-29T21:41:03Z",
+  "updated": "2026-12-01T04:34:02Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Finalización_2026_(Colombia)"
  },
  "season": {
@@ -304,8 +304,21 @@
    "stage": "cuadrangulares",
    "standings": [
     {
-     "team": "nacional",
+     "team": "medellin",
      "position": 1,
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "goals_for": 3,
+     "goals_against": 3,
+     "goal_diff": 0,
+     "points": 6,
+     "bonus": null
+    },
+    {
+     "team": "nacional",
+     "position": 2,
      "played": 3,
      "won": 1,
      "drawn": 2,
@@ -318,7 +331,7 @@
     },
     {
      "team": "santafe",
-     "position": 2,
+     "position": 3,
      "played": 3,
      "won": 1,
      "drawn": 1,
@@ -330,28 +343,15 @@
      "bonus": null
     },
     {
-     "team": "medellin",
-     "position": 3,
-     "played": 2,
-     "won": 1,
-     "drawn": 0,
-     "lost": 1,
-     "goals_for": 2,
-     "goals_against": 3,
-     "goal_diff": -1,
-     "points": 3,
-     "bonus": null
-    },
-    {
      "team": "caldas",
      "position": 4,
-     "played": 2,
+     "played": 3,
      "won": 0,
      "drawn": 1,
-     "lost": 1,
+     "lost": 2,
      "goals_for": 0,
-     "goals_against": 3,
-     "goal_diff": -3,
+     "goals_against": 4,
+     "goal_diff": -4,
      "points": 1,
      "bonus": null
     }
@@ -2960,10 +2960,10 @@
    "date": "2026-11-29",
    "home": "medellin",
    "away": "caldas",
-   "home_goals": null,
-   "away_goals": null,
+   "home_goals": 1,
+   "away_goals": 0,
    "penalties": null,
-   "status": "scheduled"
+   "status": "played"
   },
   {
    "id": "2026-ii-cuadrangulares-r4-caldas-medellin",
@@ -3247,7 +3247,7 @@
    "player_name": "Dayro Moreno",
    "team": "caldas",
    "goals": 7,
-   "played": 18
+   "played": 19
   },
   {
    "player_name": "Andrés Rentería",
