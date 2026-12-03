@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-02T12:22:27Z",
+  "updated": "2026-12-03T16:24:31Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -97,7 +97,7 @@
    "team": "aguilas",
    "position": "DF",
    "shirt_number": 28,
-   "age": 25,
+   "age": 26,
    "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
    "id": "sebastian-rodriguez"
   },
