@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-03T16:24:31Z",
+  "updated": "2026-12-04T21:55:05Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -3796,7 +3796,7 @@
    "team": "millonarios",
    "position": "FW",
    "shirt_number": 35,
-   "age": 19,
+   "age": 20,
    "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
    "id": "sebastian-mosquera"
   },
