@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-04T21:55:05Z",
+  "updated": "2026-12-05T21:49:51Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -264,15 +264,6 @@
    "id": "ricardo-marquez"
   },
   {
-   "name": "Johan Wallens",
-   "team": "alianza",
-   "position": "GK",
-   "shirt_number": 1,
-   "age": 34,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "johan-wallens"
-  },
-  {
    "name": "Juan Chaverra",
    "team": "alianza",
    "position": "GK",
@@ -345,15 +336,6 @@
    "id": "jesus-figueroa"
   },
   {
-   "name": "Israel Alba",
-   "team": "alianza",
-   "position": "DF",
-   "shirt_number": 23,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "israel-alba"
-  },
-  {
    "name": "Eduard Banguero",
    "team": "alianza",
    "position": "DF",
@@ -379,15 +361,6 @@
    "age": 23,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "juan-viveros"
-  },
-  {
-   "name": "Ever Meza",
-   "team": "alianza",
-   "position": "MF",
-   "shirt_number": 6,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "ever-meza"
   },
   {
    "name": "Jair Castillo",
@@ -460,15 +433,6 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "yeiner-londono"
-  },
-  {
-   "name": "Wiston Fernández",
-   "team": "alianza",
-   "position": "MF",
-   "shirt_number": 55,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "wiston-fernandez"
   },
   {
    "name": "Leyner Palacios",
@@ -2199,15 +2163,6 @@
    "id": "michael-barragan"
   },
   {
-   "name": "Cristian Santander",
-   "team": "fortaleza",
-   "position": "GK",
-   "shirt_number": 32,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "cristian-santander"
-  },
-  {
    "name": "Andrés Copete",
    "team": "fortaleza",
    "position": "DF",
@@ -2215,15 +2170,6 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
    "id": "andres-copete"
-  },
-  {
-   "name": "David Ramírez",
-   "team": "fortaleza",
-   "position": "DF",
-   "shirt_number": 3,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "david-ramirez"
   },
   {
    "name": "Santiago Cabezas",
@@ -2316,15 +2262,6 @@
    "id": "andy-batioja"
   },
   {
-   "name": "Leonardo Pico",
-   "team": "fortaleza",
-   "position": "MF",
-   "shirt_number": 14,
-   "age": 35,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "leonardo-pico"
-  },
-  {
    "name": "Kevin Balanta",
    "team": "fortaleza",
    "position": "MF",
@@ -2332,15 +2269,6 @@
    "age": 22,
    "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
    "id": "kevin-balanta-fortaleza"
-  },
-  {
-   "name": "Jerónimo Barrera",
-   "team": "fortaleza",
-   "position": "MF",
-   "shirt_number": 25,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "jeronimo-barrera"
   },
   {
    "name": "Richardson Rivas",
@@ -2397,15 +2325,6 @@
    "id": "italo-montano"
   },
   {
-   "name": "Sebastián Herrera",
-   "team": "fortaleza",
-   "position": "FW",
-   "shirt_number": 9,
-   "age": 32,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "sebastian-herrera"
-  },
-  {
    "name": "Franco Pulicastro",
    "team": "fortaleza",
    "position": "FW",
@@ -2431,15 +2350,6 @@
    "age": 23,
    "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
    "id": "jhoiner-salas"
-  },
-  {
-   "name": "Teun Wilke",
-   "team": "fortaleza",
-   "position": "FW",
-   "shirt_number": 29,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "teun-wilke"
   },
   {
    "name": "Juan Carrasco",
@@ -3090,15 +3000,6 @@
    "id": "jhojan-escobar"
   },
   {
-   "name": "Francisco Meza",
-   "team": "llaneros",
-   "position": "DF",
-   "shirt_number": 21,
-   "age": 35,
-   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
-   "id": "francisco-meza"
-  },
-  {
    "name": "Emilio Pardo",
    "team": "llaneros",
    "position": "DF",
@@ -3106,15 +3007,6 @@
    "age": null,
    "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
    "id": "emilio-pardo"
-  },
-  {
-   "name": "Daniel Quiñones",
-   "team": "llaneros",
-   "position": "DF",
-   "shirt_number": 99,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
-   "id": "daniel-quinones"
   },
   {
    "name": "Geovan Montes",
@@ -3189,15 +3081,6 @@
    "id": "julian-beltran"
   },
   {
-   "name": "Frank Castañeda",
-   "team": "llaneros",
-   "position": "MF",
-   "shirt_number": 32,
-   "age": 32,
-   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
-   "id": "frank-castaneda"
-  },
-  {
    "name": "Kelvin Osorio",
    "team": "llaneros",
    "position": "MF",
@@ -3241,15 +3124,6 @@
    "age": 34,
    "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
    "id": "bryan-uruena"
-  },
-  {
-   "name": "Luis Miranda",
-   "team": "llaneros",
-   "position": "FW",
-   "shirt_number": 7,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
-   "id": "luis-miranda"
   },
   {
    "name": "Yorleys Mena",
@@ -4287,15 +4161,6 @@
    "id": "santiago-aguilar"
   },
   {
-   "name": "Eber Moreno",
-   "team": "pereira",
-   "position": "DF",
-   "shirt_number": 16,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
-   "id": "eber-moreno"
-  },
-  {
    "name": "Richard Renteria",
    "team": "pereira",
    "position": "DF",
@@ -4330,15 +4195,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "fabio-delgado"
-  },
-  {
-   "name": "Tobías Bovone",
-   "team": "pereira",
-   "position": "DF",
-   "shirt_number": 30,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
-   "id": "tobias-bovone"
   },
   {
    "name": "Nicolás Rengifo",
@@ -4402,15 +4258,6 @@
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "miguel-aguirre"
-  },
-  {
-   "name": "Yúber Quiñones",
-   "team": "pereira",
-   "position": "MF",
-   "shirt_number": 88,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
-   "id": "yuber-quinones"
   },
   {
    "name": "Anderson Plata",
