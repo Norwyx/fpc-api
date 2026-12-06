@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-05T21:49:30Z",
+  "updated": "2026-12-06T21:42:29Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Finalización_2026_(Colombia)"
  },
  "season": {
@@ -364,53 +364,53 @@
     {
      "team": "millonarios",
      "position": 1,
-     "played": 4,
+     "played": 5,
      "won": 2,
      "drawn": 2,
-     "lost": 0,
+     "lost": 1,
      "goals_for": 5,
-     "goals_against": 1,
-     "goal_diff": 4,
+     "goals_against": 2,
+     "goal_diff": 3,
+     "points": 8,
+     "bonus": null
+    },
+    {
+     "team": "bucaramanga",
+     "position": 2,
+     "played": 5,
+     "won": 2,
+     "drawn": 2,
+     "lost": 1,
+     "goals_for": 9,
+     "goals_against": 8,
+     "goal_diff": 1,
      "points": 8,
      "bonus": null
     },
     {
      "team": "america",
-     "position": 2,
-     "played": 4,
-     "won": 1,
-     "drawn": 2,
-     "lost": 1,
-     "goals_for": 4,
-     "goals_against": 4,
-     "goal_diff": 0,
-     "points": 5,
-     "bonus": null
-    },
-    {
-     "team": "bucaramanga",
      "position": 3,
-     "played": 4,
+     "played": 5,
      "won": 1,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 1,
-     "goals_for": 8,
-     "goals_against": 8,
+     "goals_for": 6,
+     "goals_against": 6,
      "goal_diff": 0,
-     "points": 5,
+     "points": 6,
      "bonus": null
     },
     {
      "team": "cali",
      "position": 4,
-     "played": 4,
+     "played": 5,
      "won": 0,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 2,
-     "goals_for": 3,
-     "goals_against": 7,
+     "goals_for": 5,
+     "goals_against": 9,
      "goal_diff": -4,
-     "points": 2,
+     "points": 3,
      "bonus": null
     }
    ]
@@ -3155,10 +3155,10 @@
    "date": "2026-12-05",
    "home": "cali",
    "away": "america",
-   "home_goals": null,
-   "away_goals": null,
+   "home_goals": 2,
+   "away_goals": 2,
    "penalties": null,
-   "status": "scheduled"
+   "status": "played"
   },
   {
    "id": "2026-ii-cuadrangulares-r5-bucaramanga-millonarios",
@@ -3168,10 +3168,10 @@
    "date": "2026-12-05",
    "home": "bucaramanga",
    "away": "millonarios",
-   "home_goals": null,
-   "away_goals": null,
+   "home_goals": 1,
+   "away_goals": 0,
    "penalties": null,
-   "status": "scheduled"
+   "status": "played"
   },
   {
    "id": "2026-ii-cuadrangulares-r6-millonarios-cali",
@@ -3204,20 +3204,20 @@
   {
    "player_name": "Luciano Pons",
    "team": "bucaramanga",
-   "goals": 11,
-   "played": 21
+   "goals": 12,
+   "played": 22
   },
   {
    "player_name": "Emerson Batalla",
    "team": "bucaramanga",
    "goals": 11,
-   "played": 22
+   "played": 23
   },
   {
    "player_name": "Yeison Guzmán",
    "team": "america",
-   "goals": 10,
-   "played": 22
+   "goals": 11,
+   "played": 23
   },
   {
    "player_name": "Alfredo Morelos",

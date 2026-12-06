@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-05T21:49:51Z",
+  "updated": "2026-12-06T21:42:47Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -1690,7 +1690,7 @@
    "team": "chico",
    "position": "DF",
    "shirt_number": 24,
-   "age": 25,
+   "age": 26,
    "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
    "id": "cristian-mosquera"
   },
