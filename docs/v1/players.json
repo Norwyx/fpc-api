@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-06T21:42:47Z",
+  "updated": "2026-12-08T03:29:09Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -439,7 +439,7 @@
    "team": "alianza",
    "position": "MF",
    "shirt_number": 88,
-   "age": 22,
+   "age": 23,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "leyner-palacios"
   },
@@ -1920,15 +1920,6 @@
    "id": "hernan-lopes"
   },
   {
-   "name": "Diego Calcaterra",
-   "team": "cucuta",
-   "position": "DF",
-   "shirt_number": 3,
-   "age": 25,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "diego-calcaterra"
-  },
-  {
    "name": "Jhon Alexander Quiñones",
    "team": "cucuta",
    "position": "DF",
@@ -1938,15 +1929,6 @@
    "id": "jhon-alexander-quinones"
   },
   {
-   "name": "Kevin Tamayo",
-   "team": "cucuta",
-   "position": "DF",
-   "shirt_number": 14,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "kevin-tamayo"
-  },
-  {
    "name": "Leison Ochoa",
    "team": "cucuta",
    "position": "DF",
@@ -1954,15 +1936,6 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "leison-ochoa"
-  },
-  {
-   "name": "Joao Abonía",
-   "team": "cucuta",
-   "position": "DF",
-   "shirt_number": 26,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "joao-abonia"
   },
   {
    "name": "Mauricio Duarte",
@@ -2008,15 +1981,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "diego-ceballos"
-  },
-  {
-   "name": "Léider Berdugo",
-   "team": "cucuta",
-   "position": "MF",
-   "shirt_number": 10,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "leider-berdugo"
   },
   {
    "name": "Santiago Vásquez",
@@ -2406,15 +2370,6 @@
    "id": "miguel-amaya"
   },
   {
-   "name": "Miguel Pernía",
-   "team": "internacional-bogota",
-   "position": "DF",
-   "shirt_number": 13,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "miguel-pernia"
-  },
-  {
    "name": "Yulián Gómez",
    "team": "internacional-bogota",
    "position": "DF",
@@ -2422,15 +2377,6 @@
    "age": 28,
    "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
    "id": "yulian-gomez"
-  },
-  {
-   "name": "Joan Castro",
-   "team": "internacional-bogota",
-   "position": "DF",
-   "shirt_number": 20,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "joan-castro"
   },
   {
    "name": "Ronaldo Julio",
@@ -2478,24 +2424,6 @@
    "id": "facundo-bone"
   },
   {
-   "name": "Mateo Santamaría",
-   "team": "internacional-bogota",
-   "position": "MF",
-   "shirt_number": 14,
-   "age": 21,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "mateo-santamaria"
-  },
-  {
-   "name": "Dannovi Quiñones",
-   "team": "internacional-bogota",
-   "position": "MF",
-   "shirt_number": 15,
-   "age": 25,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "dannovi-quinones"
-  },
-  {
    "name": "Fabián Chaverra",
    "team": "internacional-bogota",
    "position": "MF",
@@ -2541,15 +2469,6 @@
    "id": "fabricio-sanguinetti"
   },
   {
-   "name": "Diego Duarte",
-   "team": "internacional-bogota",
-   "position": "FW",
-   "shirt_number": 9,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "diego-duarte"
-  },
-  {
    "name": "Cristian Dájome",
    "team": "internacional-bogota",
    "position": "FW",
@@ -2557,15 +2476,6 @@
    "age": 32,
    "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
    "id": "cristian-dajome"
-  },
-  {
-   "name": "Yojan Garcés",
-   "team": "internacional-bogota",
-   "position": "FW",
-   "shirt_number": 21,
-   "age": 20,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "yojan-garces"
   },
   {
    "name": "Emilio Gutiérrez",
@@ -2811,6 +2721,15 @@
    "id": "jermein-pena"
   },
   {
+   "name": "Junior Hernández",
+   "team": "junior",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "junior-hernandez"
+  },
+  {
    "name": "Dilan Villarreal SUB-20",
    "team": "junior",
    "position": "MF",
@@ -2881,6 +2800,15 @@
    "age": 25,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
    "id": "fabian-angel"
+  },
+  {
+   "name": "Bryan Rovira",
+   "team": "junior",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 30,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "bryan-rovira"
   },
   {
    "name": "Guillermo Paiva",
@@ -3850,7 +3778,7 @@
    "team": "nacional",
    "position": "MF",
    "shirt_number": 10,
-   "age": 33,
+   "age": 34,
    "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
    "id": "edwin-cardona"
   },
@@ -4035,6 +3963,15 @@
    "id": "luis-marquinez-pasto"
   },
   {
+   "name": "Victor Cabezas",
+   "team": "pasto",
+   "position": "GK",
+   "shirt_number": null,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "victor-cabezas"
+  },
+  {
    "name": "Heiler Moreno",
    "team": "pasto",
    "position": "DF",
@@ -4042,15 +3979,6 @@
    "age": 18,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
    "id": "heiler-moreno"
-  },
-  {
-   "name": "Hervin Goyes",
-   "team": "pasto",
-   "position": "DF",
-   "shirt_number": 27,
-   "age": 20,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
-   "id": "hervin-goyes"
   },
   {
    "name": "Frank Martínez",
@@ -4078,6 +4006,42 @@
    "age": 25,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
    "id": "jonathan-perlaza"
+  },
+  {
+   "name": "Didier Chillambo",
+   "team": "pasto",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 16,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "didier-chillambo"
+  },
+  {
+   "name": "Kevin Santacruz",
+   "team": "pasto",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 18,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "kevin-santacruz"
+  },
+  {
+   "name": "Kevin Castro",
+   "team": "pasto",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "kevin-castro"
+  },
+  {
+   "name": "Mateo Santamaría",
+   "team": "pasto",
+   "position": "MF",
+   "shirt_number": 14,
+   "age": 21,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "mateo-santamaria"
   },
   {
    "name": "Patrick Preciado",
@@ -4683,15 +4647,6 @@
    "id": "cristian-arrieta"
   },
   {
-   "name": "Junior Hernández",
-   "team": "tolima",
-   "position": "DF",
-   "shirt_number": 20,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "junior-hernandez"
-  },
-  {
    "name": "Shean Paul Barbosa",
    "team": "tolima",
    "position": "DF",
@@ -4782,15 +4737,6 @@
    "id": "sebastian-guzman"
   },
   {
-   "name": "Bryan Rovira",
-   "team": "tolima",
-   "position": "MF",
-   "shirt_number": 80,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "bryan-rovira"
-  },
-  {
    "name": "Jorge Hurtado",
    "team": "tolima",
    "position": "FW",
@@ -4800,15 +4746,6 @@
    "id": "jorge-hurtado"
   },
   {
-   "name": "Ever Valencia",
-   "team": "tolima",
-   "position": "FW",
-   "shirt_number": 8,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "ever-valencia"
-  },
-  {
    "name": "Luis Sandoval",
    "team": "tolima",
    "position": "FW",
@@ -4816,15 +4753,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
    "id": "luis-sandoval"
-  },
-  {
-   "name": "Jáder Valencia",
-   "team": "tolima",
-   "position": "FW",
-   "shirt_number": 11,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "jader-valencia"
   },
   {
    "name": "Sergio Aguayo",

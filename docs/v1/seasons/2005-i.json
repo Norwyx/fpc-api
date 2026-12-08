@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-06T21:41:01Z",
+  "updated": "2026-12-08T03:26:18Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Apertura_2005_(Colombia)"
  },
  "season": {
@@ -416,19 +416,6 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r1-nacional-america",
-   "stage": "regular",
-   "round": 1,
-   "leg": null,
-   "date": "2005-02-13",
-   "home": "nacional",
-   "away": "america",
-   "home_goals": 2,
-   "away_goals": 1,
-   "penalties": null,
-   "status": "played"
-  },
-  {
    "id": "2005-i-regular-r1-tolima-pasto",
    "stage": "regular",
    "round": 1,
@@ -481,11 +468,24 @@
    "status": "played"
   },
   {
+   "id": "2005-i-regular-r1-nacional-america",
+   "stage": "regular",
+   "round": 1,
+   "leg": null,
+   "date": null,
+   "home": "nacional",
+   "away": "america",
+   "home_goals": 2,
+   "away_goals": 1,
+   "penalties": null,
+   "status": "played"
+  },
+  {
    "id": "2005-i-regular-r1-bucaramanga-pereira",
    "stage": "regular",
    "round": 1,
    "leg": null,
-   "date": "2005-02-13",
+   "date": "2005-02-23",
    "home": "bucaramanga",
    "away": "pereira",
    "home_goals": 0,
@@ -498,7 +498,7 @@
    "stage": "regular",
    "round": 1,
    "leg": null,
-   "date": "2005-02-13",
+   "date": "2005-03-09",
    "home": "magdalena",
    "away": "junior",
    "home_goals": 1,
@@ -602,7 +602,7 @@
    "stage": "regular",
    "round": 2,
    "leg": null,
-   "date": "2005-02-16",
+   "date": "2005-02-23",
    "home": "junior",
    "away": "cali",
    "home_goals": 3,
@@ -615,7 +615,7 @@
    "stage": "regular",
    "round": 2,
    "leg": null,
-   "date": "2005-02-16",
+   "date": "2005-03-23",
    "home": "america",
    "away": "magdalena",
    "home_goals": 2,
@@ -633,19 +633,6 @@
    "away": "quindio",
    "home_goals": 3,
    "away_goals": 0,
-   "penalties": null,
-   "status": "played"
-  },
-  {
-   "id": "2005-i-regular-r3-santafe-tolima",
-   "stage": "regular",
-   "round": 3,
-   "leg": null,
-   "date": "2005-02-20",
-   "home": "santafe",
-   "away": "tolima",
-   "home_goals": 0,
-   "away_goals": 2,
    "penalties": null,
    "status": "played"
   },
@@ -715,11 +702,24 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r3-caldas-pasto",
+   "id": "2005-i-regular-r3-santafe-tolima",
    "stage": "regular",
    "round": 3,
    "leg": null,
    "date": "2005-02-20",
+   "home": "santafe",
+   "away": "tolima",
+   "home_goals": 0,
+   "away_goals": 2,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "2005-i-regular-r3-caldas-pasto",
+   "stage": "regular",
+   "round": 3,
+   "leg": null,
+   "date": "2005-04-20",
    "home": "caldas",
    "away": "pasto",
    "home_goals": 1,
@@ -732,7 +732,7 @@
    "stage": "regular",
    "round": 3,
    "leg": null,
-   "date": "2005-02-20",
+   "date": "2005-04-20",
    "home": "america",
    "away": "cali",
    "home_goals": 0,
@@ -793,19 +793,6 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r4-america-bucaramanga",
-   "stage": "regular",
-   "round": 4,
-   "leg": null,
-   "date": "2005-02-27",
-   "home": "america",
-   "away": "bucaramanga",
-   "home_goals": 1,
-   "away_goals": 2,
-   "penalties": null,
-   "status": "played"
-  },
-  {
    "id": "2005-i-regular-r4-real-cartagena-cali",
    "stage": "regular",
    "round": 4,
@@ -845,11 +832,24 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r4-medellin-chico",
+   "id": "2005-i-regular-r4-america-bucaramanga",
    "stage": "regular",
    "round": 4,
    "leg": null,
    "date": "2005-02-27",
+   "home": "america",
+   "away": "bucaramanga",
+   "home_goals": 1,
+   "away_goals": 2,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "2005-i-regular-r4-medellin-chico",
+   "stage": "regular",
+   "round": 4,
+   "leg": null,
+   "date": "2005-03-27",
    "home": "medellin",
    "away": "chico",
    "home_goals": 1,
@@ -953,7 +953,7 @@
    "stage": "regular",
    "round": 5,
    "leg": null,
-   "date": "2005-03-02",
+   "date": "2005-03-09",
    "home": "caldas",
    "away": "tolima",
    "home_goals": 1,
@@ -966,7 +966,7 @@
    "stage": "regular",
    "round": 5,
    "leg": null,
-   "date": "2005-03-02",
+   "date": "2005-04-13",
    "home": "chico",
    "away": "junior",
    "home_goals": 2,
@@ -1105,19 +1105,6 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r7-nacional-tolima",
-   "stage": "regular",
-   "round": 7,
-   "leg": null,
-   "date": "2005-03-13",
-   "home": "nacional",
-   "away": "tolima",
-   "home_goals": 1,
-   "away_goals": 3,
-   "penalties": null,
-   "status": "played"
-  },
-  {
    "id": "2005-i-regular-r7-magdalena-caldas",
    "stage": "regular",
    "round": 7,
@@ -1205,6 +1192,19 @@
    "away": "medellin",
    "home_goals": 3,
    "away_goals": 0,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "2005-i-regular-r7-nacional-tolima",
+   "stage": "regular",
+   "round": 7,
+   "leg": null,
+   "date": "2005-03-13",
+   "home": "nacional",
+   "away": "tolima",
+   "home_goals": 1,
+   "away_goals": 3,
    "penalties": null,
    "status": "played"
   },
@@ -1317,7 +1317,7 @@
    "stage": "regular",
    "round": 8,
    "leg": null,
-   "date": "2005-03-16",
+   "date": "2005-04-27",
    "home": "junior",
    "away": "pereira",
    "home_goals": 2,
@@ -1348,19 +1348,6 @@
    "away": "caldas",
    "home_goals": 2,
    "away_goals": 2,
-   "penalties": null,
-   "status": "played"
-  },
-  {
-   "id": "2005-i-regular-r9-medellin-nacional",
-   "stage": "regular",
-   "round": 9,
-   "leg": null,
-   "date": "2005-03-20",
-   "home": "medellin",
-   "away": "nacional",
-   "home_goals": 0,
-   "away_goals": 4,
    "penalties": null,
    "status": "played"
   },
@@ -1439,6 +1426,19 @@
    "away": "huila",
    "home_goals": 1,
    "away_goals": 2,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "2005-i-regular-r9-medellin-nacional",
+   "stage": "regular",
+   "round": 9,
+   "leg": null,
+   "date": "2005-03-20",
+   "home": "medellin",
+   "away": "nacional",
+   "home_goals": 0,
+   "away_goals": 4,
    "penalties": null,
    "status": "played"
   },
@@ -1534,19 +1534,6 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r10-pereira-america",
-   "stage": "regular",
-   "round": 10,
-   "leg": null,
-   "date": "2005-04-03",
-   "home": "pereira",
-   "away": "america",
-   "home_goals": 1,
-   "away_goals": 2,
-   "penalties": null,
-   "status": "played"
-  },
-  {
    "id": "2005-i-regular-r10-medellin-junior",
    "stage": "regular",
    "round": 10,
@@ -1560,11 +1547,24 @@
    "status": "played"
   },
   {
+   "id": "2005-i-regular-r10-pereira-america",
+   "stage": "regular",
+   "round": 10,
+   "leg": null,
+   "date": "2005-04-03",
+   "home": "pereira",
+   "away": "america",
+   "home_goals": 1,
+   "away_goals": 2,
+   "penalties": null,
+   "status": "played"
+  },
+  {
    "id": "2005-i-regular-r11-tolima-junior",
    "stage": "regular",
    "round": 11,
    "leg": null,
-   "date": "2005-04-06",
+   "date": "2005-03-31",
    "home": "tolima",
    "away": "junior",
    "home_goals": 1,
@@ -1690,19 +1690,6 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r12-cali-tolima",
-   "stage": "regular",
-   "round": 12,
-   "leg": null,
-   "date": "2005-04-10",
-   "home": "cali",
-   "away": "tolima",
-   "home_goals": 1,
-   "away_goals": 2,
-   "penalties": null,
-   "status": "played"
-  },
-  {
    "id": "2005-i-regular-r12-bucaramanga-magdalena",
    "stage": "regular",
    "round": 12,
@@ -1794,6 +1781,19 @@
    "status": "played"
   },
   {
+   "id": "2005-i-regular-r12-cali-tolima",
+   "stage": "regular",
+   "round": 12,
+   "leg": null,
+   "date": "2005-04-10",
+   "home": "cali",
+   "away": "tolima",
+   "home_goals": 1,
+   "away_goals": 2,
+   "penalties": null,
+   "status": "played"
+  },
+  {
    "id": "2005-i-regular-r13-nacional-chico",
    "stage": "regular",
    "round": 13,
@@ -1816,19 +1816,6 @@
    "away": "america",
    "home_goals": 0,
    "away_goals": 0,
-   "penalties": null,
-   "status": "played"
-  },
-  {
-   "id": "2005-i-regular-r13-real-cartagena-junior",
-   "stage": "regular",
-   "round": 13,
-   "leg": null,
-   "date": "2005-04-17",
-   "home": "real-cartagena",
-   "away": "junior",
-   "home_goals": 3,
-   "away_goals": 1,
    "penalties": null,
    "status": "played"
   },
@@ -1907,6 +1894,19 @@
    "away": "bucaramanga",
    "home_goals": 2,
    "away_goals": 0,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "2005-i-regular-r13-real-cartagena-junior",
+   "stage": "regular",
+   "round": 13,
+   "leg": null,
+   "date": "2005-04-17",
+   "home": "real-cartagena",
+   "away": "junior",
+   "home_goals": 3,
+   "away_goals": 1,
    "penalties": null,
    "status": "played"
   },
@@ -2002,19 +2002,6 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r14-medellin-pasto",
-   "stage": "regular",
-   "round": 14,
-   "leg": null,
-   "date": "2005-04-24",
-   "home": "medellin",
-   "away": "pasto",
-   "home_goals": 2,
-   "away_goals": 1,
-   "penalties": null,
-   "status": "played"
-  },
-  {
    "id": "2005-i-regular-r14-junior-quindio",
    "stage": "regular",
    "round": 14,
@@ -2023,6 +2010,19 @@
    "home": "junior",
    "away": "quindio",
    "home_goals": 3,
+   "away_goals": 1,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "2005-i-regular-r14-medellin-pasto",
+   "stage": "regular",
+   "round": 14,
+   "leg": null,
+   "date": "2005-04-24",
+   "home": "medellin",
+   "away": "pasto",
+   "home_goals": 2,
    "away_goals": 1,
    "penalties": null,
    "status": "played"
@@ -2093,19 +2093,6 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r15-nacional-millonarios",
-   "stage": "regular",
-   "round": 15,
-   "leg": null,
-   "date": "2005-05-01",
-   "home": "nacional",
-   "away": "millonarios",
-   "home_goals": 1,
-   "away_goals": 1,
-   "penalties": null,
-   "status": "played"
-  },
-  {
    "id": "2005-i-regular-r15-magdalena-huila",
    "stage": "regular",
    "round": 15,
@@ -2141,6 +2128,19 @@
    "away": "envigado",
    "home_goals": 0,
    "away_goals": 0,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "2005-i-regular-r15-nacional-millonarios",
+   "stage": "regular",
+   "round": 15,
+   "leg": null,
+   "date": "2005-05-01",
+   "home": "nacional",
+   "away": "millonarios",
+   "home_goals": 1,
+   "away_goals": 1,
    "penalties": null,
    "status": "played"
   },
@@ -2405,19 +2405,6 @@
    "status": "played"
   },
   {
-   "id": "2005-i-regular-r18-millonarios-bucaramanga",
-   "stage": "regular",
-   "round": 18,
-   "leg": null,
-   "date": "2005-05-15",
-   "home": "millonarios",
-   "away": "bucaramanga",
-   "home_goals": 1,
-   "away_goals": 1,
-   "penalties": null,
-   "status": "played"
-  },
-  {
    "id": "2005-i-regular-r18-pereira-cali",
    "stage": "regular",
    "round": 18,
@@ -2490,6 +2477,19 @@
    "date": "2005-05-15",
    "home": "quindio",
    "away": "pasto",
+   "home_goals": 1,
+   "away_goals": 1,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "2005-i-regular-r18-millonarios-bucaramanga",
+   "stage": "regular",
+   "round": 18,
+   "leg": null,
+   "date": "2005-05-15",
+   "home": "millonarios",
+   "away": "bucaramanga",
    "home_goals": 1,
    "away_goals": 1,
    "penalties": null,
