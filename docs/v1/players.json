@@ -1,13 +1,14 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-09T00:39:14Z",
+  "updated": "2026-12-10T05:00:19Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
    "homónimos 'kevin-londono' en ['bucaramanga', 'cucuta']: ids sufijados con el club",
    "homónimos 'luis-marquinez' en ['nacional', 'pasto']: ids sufijados con el club",
-   "homónimos 'luis-palacios' en ['pereira', 'santafe']: ids sufijados con el club"
+   "homónimos 'luis-palacios' en ['pereira', 'santafe']: ids sufijados con el club",
+   "homónimos 'marlon-balanta' en ['real-cartagena', 'santafe']: ids sufijados con el club"
   ]
  },
  "players": [
@@ -322,7 +323,7 @@
    "team": "alianza",
    "position": "DF",
    "shirt_number": 16,
-   "age": 25,
+   "age": 26,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "yilson-rosales"
   },
@@ -1596,294 +1597,6 @@
    "id": "alejandro-rojo"
   },
   {
-   "name": "David Agudelo",
-   "team": "chico",
-   "position": "GK",
-   "shirt_number": 1,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "david-agudelo"
-  },
-  {
-   "name": "Branndon Zapata",
-   "team": "chico",
-   "position": "GK",
-   "shirt_number": 12,
-   "age": null,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "branndon-zapata"
-  },
-  {
-   "name": "David Quintero",
-   "team": "chico",
-   "position": "GK",
-   "shirt_number": null,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "david-quintero"
-  },
-  {
-   "name": "Rogerio Caicedo",
-   "team": "chico",
-   "position": "GK",
-   "shirt_number": null,
-   "age": 32,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "rogerio-caicedo"
-  },
-  {
-   "name": "Daniel Polanco",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": 2,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "daniel-polanco"
-  },
-  {
-   "name": "Jefferson Mena",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": 4,
-   "age": 37,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "jefferson-mena"
-  },
-  {
-   "name": "Jhonier Alomía",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": 5,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "jhonier-alomia"
-  },
-  {
-   "name": "Yaliston Martínez",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": 13,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "yaliston-martinez"
-  },
-  {
-   "name": "Cristian Blanco",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": 14,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "cristian-blanco"
-  },
-  {
-   "name": "Sander Navarro",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": 15,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "sander-navarro"
-  },
-  {
-   "name": "Cristian Mosquera",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": 24,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "cristian-mosquera"
-  },
-  {
-   "name": "Juan Palma",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": 25,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "juan-palma"
-  },
-  {
-   "name": "Jesús Campo",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": null,
-   "age": 18,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "jesus-campo"
-  },
-  {
-   "name": "Arlen Banguero",
-   "team": "chico",
-   "position": "DF",
-   "shirt_number": null,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "arlen-banguero"
-  },
-  {
-   "name": "Camilo Quiceno",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": 3,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "camilo-quiceno"
-  },
-  {
-   "name": "Juan Díaz",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": 6,
-   "age": 25,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "juan-diaz"
-  },
-  {
-   "name": "Sebastián Salazar",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": 8,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "sebastian-salazar"
-  },
-  {
-   "name": "Yesus Cabrera",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": 10,
-   "age": 36,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "yesus-cabrera"
-  },
-  {
-   "name": "Delio Ramírez",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": 11,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "delio-ramirez"
-  },
-  {
-   "name": "Santiago Mera",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": 16,
-   "age": 25,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "santiago-mera"
-  },
-  {
-   "name": "Estiven Sarria",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": 17,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "estiven-sarria"
-  },
-  {
-   "name": "Junior Palacios",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": 18,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "junior-palacios"
-  },
-  {
-   "name": "Sebastián Viveros",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": null,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "sebastian-viveros"
-  },
-  {
-   "name": "Juan Peñaloza",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": null,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "juan-penaloza"
-  },
-  {
-   "name": "Andrés Aedo",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": null,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "andres-aedo"
-  },
-  {
-   "name": "Jhon Romaña",
-   "team": "chico",
-   "position": "MF",
-   "shirt_number": null,
-   "age": 21,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "jhon-romana"
-  },
-  {
-   "name": "Felipe Cifuentes",
-   "team": "chico",
-   "position": "FW",
-   "shirt_number": 7,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "felipe-cifuentes"
-  },
-  {
-   "name": "Isaac Camargo",
-   "team": "chico",
-   "position": "FW",
-   "shirt_number": 9,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "isaac-camargo"
-  },
-  {
-   "name": "Óscar Caicedo",
-   "team": "chico",
-   "position": "FW",
-   "shirt_number": 17,
-   "age": 20,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "oscar-caicedo"
-  },
-  {
-   "name": "Julián Castillo",
-   "team": "chico",
-   "position": "FW",
-   "shirt_number": 19,
-   "age": 20,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "julian-castillo"
-  },
-  {
-   "name": "Jacobo Pimentel",
-   "team": "chico",
-   "position": "FW",
-   "shirt_number": 21,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "jacobo-pimentel"
-  },
-  {
-   "name": "Alejandro Maya",
-   "team": "chico",
-   "position": "FW",
-   "shirt_number": null,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Boyacá_Chicó",
-   "id": "alejandro-maya"
-  },
-  {
    "name": "Juan David Ramirez",
    "team": "cucuta",
    "position": "GK",
@@ -2494,132 +2207,6 @@
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
    "id": "hather-cuesta"
-  },
-  {
-   "name": "Franklin Mosquera",
-   "team": "jaguares",
-   "position": "GK",
-   "shirt_number": 12,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "franklin-mosquera"
-  },
-  {
-   "name": "Jonathan Lovera",
-   "team": "jaguares",
-   "position": "DF",
-   "shirt_number": 6,
-   "age": 21,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "jonathan-lovera"
-  },
-  {
-   "name": "Nicolás Giraldo",
-   "team": "jaguares",
-   "position": "DF",
-   "shirt_number": 22,
-   "age": 33,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "nicolas-giraldo"
-  },
-  {
-   "name": "Juan Arcila",
-   "team": "jaguares",
-   "position": "DF",
-   "shirt_number": 23,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "juan-arcila"
-  },
-  {
-   "name": "Yan Mosquera",
-   "team": "jaguares",
-   "position": "DF",
-   "shirt_number": null,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "yan-mosquera"
-  },
-  {
-   "name": "Royscer Colpa",
-   "team": "jaguares",
-   "position": "MF",
-   "shirt_number": 5,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "royscer-colpa"
-  },
-  {
-   "name": "Johan Hinestroza",
-   "team": "jaguares",
-   "position": "MF",
-   "shirt_number": 13,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "johan-hinestroza"
-  },
-  {
-   "name": "Jader Maza",
-   "team": "jaguares",
-   "position": "MF",
-   "shirt_number": 15,
-   "age": 32,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "jader-maza"
-  },
-  {
-   "name": "Esteban Beltrán",
-   "team": "jaguares",
-   "position": "MF",
-   "shirt_number": 16,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "esteban-beltran"
-  },
-  {
-   "name": "Rafael Bustamante",
-   "team": "jaguares",
-   "position": "MF",
-   "shirt_number": 21,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "rafael-bustamante"
-  },
-  {
-   "name": "Johar Mejía",
-   "team": "jaguares",
-   "position": "FW",
-   "shirt_number": 9,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "johar-mejia"
-  },
-  {
-   "name": "Andrés Rentería",
-   "team": "jaguares",
-   "position": "FW",
-   "shirt_number": 11,
-   "age": 33,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "andres-renteria"
-  },
-  {
-   "name": "Darwin López",
-   "team": "jaguares",
-   "position": "FW",
-   "shirt_number": 17,
-   "age": 34,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "darwin-lopez"
-  },
-  {
-   "name": "Santiago Cubides",
-   "team": "jaguares",
-   "position": "FW",
-   "shirt_number": 24,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Jaguares_de_Córdoba",
-   "id": "santiago-cubides"
   },
   {
    "name": "Mauro Silveira",
@@ -3999,6 +3586,15 @@
    "id": "ramiro-morales"
   },
   {
+   "name": "Miguel Pernía",
+   "team": "pasto",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "miguel-pernia"
+  },
+  {
    "name": "Jonathan Perlaza",
    "team": "pasto",
    "position": "MF",
@@ -4060,6 +3656,15 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
    "id": "luther-rueda"
+  },
+  {
+   "name": "Anthony Lozano",
+   "team": "pasto",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 33,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "anthony-lozano"
   },
   {
    "name": "Jorge Martínez",
@@ -4267,6 +3872,546 @@
    "age": 18,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "andres-calderon"
+  },
+  {
+   "name": "Mauricio Jiménez",
+   "team": "quindio",
+   "position": "GK",
+   "shirt_number": 1,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "mauricio-jimenez"
+  },
+  {
+   "name": "Sergio Pabón",
+   "team": "quindio",
+   "position": "GK",
+   "shirt_number": 12,
+   "age": 30,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "sergio-pabon"
+  },
+  {
+   "name": "Joel Silva",
+   "team": "quindio",
+   "position": "GK",
+   "shirt_number": 30,
+   "age": 37,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "joel-silva"
+  },
+  {
+   "name": "Uberney Rovira",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 2,
+   "age": 21,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "uberney-rovira"
+  },
+  {
+   "name": "Mauricio Castaño",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 3,
+   "age": 33,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "mauricio-castano"
+  },
+  {
+   "name": "Jhovanny Delgado",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 4,
+   "age": null,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "jhovanny-delgado"
+  },
+  {
+   "name": "Santiago Roa 3.º",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 5,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "santiago-roa-3"
+  },
+  {
+   "name": "Luis Rodrigo Morán",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 14,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "luis-rodrigo-moran"
+  },
+  {
+   "name": "Yosimarc Torres",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 16,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "yosimarc-torres"
+  },
+  {
+   "name": "Jaminson Sandoval",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 19,
+   "age": 23,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "jaminson-sandoval"
+  },
+  {
+   "name": "Juan Esteban Ocampo",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 20,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "juan-esteban-ocampo"
+  },
+  {
+   "name": "Martín Payares",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 22,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "martin-payares"
+  },
+  {
+   "name": "José Samuel Ortiz",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": 28,
+   "age": null,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "jose-samuel-ortiz"
+  },
+  {
+   "name": "Christian Andrade",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "christian-andrade"
+  },
+  {
+   "name": "Hermen Landázuri",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "hermen-landazuri"
+  },
+  {
+   "name": "José Preciado",
+   "team": "quindio",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 24,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "jose-preciado"
+  },
+  {
+   "name": "Santiago Orozco",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 6,
+   "age": 30,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "santiago-orozco"
+  },
+  {
+   "name": "Fredy Valencia",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 8,
+   "age": 25,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "fredy-valencia"
+  },
+  {
+   "name": "Javier Reina 1.º",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 10,
+   "age": 37,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "javier-reina-1"
+  },
+  {
+   "name": "Sebastián López",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 11,
+   "age": null,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "sebastian-lopez"
+  },
+  {
+   "name": "Félix Mosquera",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 15,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "felix-mosquera"
+  },
+  {
+   "name": "Jhonier Viveros",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 17,
+   "age": 34,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "jhonier-viveros"
+  },
+  {
+   "name": "Juan Sebastián Ramírez",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 18,
+   "age": 21,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "juan-sebastian-ramirez"
+  },
+  {
+   "name": "Andrés Tello",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 23,
+   "age": 30,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "andres-tello"
+  },
+  {
+   "name": "Juan Pablo Ibargüen",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 24,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "juan-pablo-ibarguen"
+  },
+  {
+   "name": "Cristian David Correa",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 21,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "cristian-david-correa"
+  },
+  {
+   "name": "José David Lloreda 2.º",
+   "team": "quindio",
+   "position": "FW",
+   "shirt_number": 7,
+   "age": 32,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "jose-david-lloreda-2"
+  },
+  {
+   "name": "Miller Bacca",
+   "team": "quindio",
+   "position": "FW",
+   "shirt_number": 9,
+   "age": 23,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "miller-bacca"
+  },
+  {
+   "name": "Alejandro Álvarez",
+   "team": "quindio",
+   "position": "FW",
+   "shirt_number": 21,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "alejandro-alvarez"
+  },
+  {
+   "name": "Andrés Carabalí",
+   "team": "quindio",
+   "position": "FW",
+   "shirt_number": 25,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "andres-carabali"
+  },
+  {
+   "name": "Ronald Angulo",
+   "team": "quindio",
+   "position": "FW",
+   "shirt_number": 29,
+   "age": 25,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "ronald-angulo"
+  },
+  {
+   "name": "Aldo Montes",
+   "team": "real-cartagena",
+   "position": "GK",
+   "shirt_number": 1,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "aldo-montes"
+  },
+  {
+   "name": "Guillermo Gómez",
+   "team": "real-cartagena",
+   "position": "GK",
+   "shirt_number": 22,
+   "age": 30,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "guillermo-gomez"
+  },
+  {
+   "name": "Humberto García",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 3,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "humberto-garcia"
+  },
+  {
+   "name": "Samuel Barco",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 4,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "samuel-barco"
+  },
+  {
+   "name": "Andrés Escobar",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 6,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "andres-escobar"
+  },
+  {
+   "name": "Cristian Florez",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 15,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "cristian-florez"
+  },
+  {
+   "name": "Joiner Moreno",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 19,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "joiner-moreno"
+  },
+  {
+   "name": "Ronaldo Lora",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 23,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "ronaldo-lora"
+  },
+  {
+   "name": "Guillermo Tegüe",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 24,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "guillermo-tegue"
+  },
+  {
+   "name": "Carlos de las Salas",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 25,
+   "age": 28,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "carlos-de-las-salas"
+  },
+  {
+   "name": "Cristian Graciano",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 26,
+   "age": 23,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "cristian-graciano"
+  },
+  {
+   "name": "Marlon Balanta",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": 33,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "marlon-balanta-real-cartagena"
+  },
+  {
+   "name": "Carlos Paternina",
+   "team": "real-cartagena",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "carlos-paternina"
+  },
+  {
+   "name": "Jheison Solarte",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 5,
+   "age": 25,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "jheison-solarte"
+  },
+  {
+   "name": "Jarlan Barrera",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 7,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "jarlan-barrera"
+  },
+  {
+   "name": "Luis Guevara",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 8,
+   "age": 25,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "luis-guevara"
+  },
+  {
+   "name": "Didier Pino",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 14,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "didier-pino"
+  },
+  {
+   "name": "Juan Pablo Gallego",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 18,
+   "age": 25,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "juan-pablo-gallego"
+  },
+  {
+   "name": "Juan David Rodríguez",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 21,
+   "age": 34,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "juan-david-rodriguez"
+  },
+  {
+   "name": "Hector Long",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 25,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "hector-long"
+  },
+  {
+   "name": "Álvaro Meléndez",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 27,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "alvaro-melendez"
+  },
+  {
+   "name": "Edison López",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 80,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "edison-lopez"
+  },
+  {
+   "name": "Jean Pineda",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "jean-pineda"
+  },
+  {
+   "name": "Janeth Alemán",
+   "team": "real-cartagena",
+   "position": "FW",
+   "shirt_number": 7,
+   "age": 24,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "janeth-aleman"
+  },
+  {
+   "name": "Mauro Manotas",
+   "team": "real-cartagena",
+   "position": "FW",
+   "shirt_number": 9,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "mauro-manotas"
+  },
+  {
+   "name": "Fredy Montero",
+   "team": "real-cartagena",
+   "position": "FW",
+   "shirt_number": 10,
+   "age": 39,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "fredy-montero"
+  },
+  {
+   "name": "Luis Angel Yanes",
+   "team": "real-cartagena",
+   "position": "FW",
+   "shirt_number": 11,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "luis-angel-yanes"
+  },
+  {
+   "name": "Diego Castillo",
+   "team": "real-cartagena",
+   "position": "FW",
+   "shirt_number": 99,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "diego-castillo"
+  },
+  {
+   "name": "Jerson Cáceres",
+   "team": "real-cartagena",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "jerson-caceres"
   },
   {
    "name": "Andrés Mosquera",
@@ -4536,7 +4681,7 @@
    "shirt_number": 34,
    "age": 18,
    "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "marlon-balanta"
+   "id": "marlon-balanta-santafe"
   },
   {
    "name": "Cristhian Portocarrero",

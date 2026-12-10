@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-09T00:33:40Z",
+  "updated": "2026-12-10T04:55:27Z",
   "source": "https://es.wikipedia.org/wiki/Categoría_Primera_A"
  },
  "teams": [
@@ -96,21 +96,6 @@
    "active": true
   },
   {
-   "id": "chico",
-   "name": "Boyacá Chicó",
-   "short_name": "Chicó",
-   "city": "Tunja",
-   "stadium": "La Independencia",
-   "capacity": 20630,
-   "founded": 2002,
-   "colors": {
-    "primary": "#0B5ED7",
-    "secondary": "#FFFFFF"
-   },
-   "wikipedia": "https://es.wikipedia.org/wiki//wiki/Boyac%C3%A1_Chic%C3%B3",
-   "active": true
-  },
-  {
    "id": "cucuta",
    "name": "Cúcuta Deportivo",
    "short_name": "Cúcuta",
@@ -153,27 +138,12 @@
    "active": true
   },
   {
-   "id": "jaguares",
-   "name": "Jaguares de Córdoba",
-   "short_name": "Jaguares",
-   "city": "Montería",
-   "stadium": "Jaraguay",
-   "capacity": 12000,
-   "founded": 2012,
-   "colors": {
-    "primary": "#C8102E",
-    "secondary": "#000000"
-   },
-   "wikipedia": "https://es.wikipedia.org/wiki//wiki/Jaguares_de_C%C3%B3rdoba",
-   "active": true
-  },
-  {
    "id": "junior",
    "name": "Junior",
    "short_name": "Junior",
    "city": "Barranquilla",
-   "stadium": "Metropolitano Roberto Meléndez Municipal Romelio Martínez",
-   "capacity": 466908600,
+   "stadium": "Metropolitano Roberto Meléndez",
+   "capacity": 65010,
    "founded": 1924,
    "colors": {
     "primary": "#C8102E",
@@ -270,6 +240,33 @@
     "secondary": "#000000"
    },
    "wikipedia": "https://es.wikipedia.org/wiki//wiki/Deportivo_Pereira",
+   "active": true
+  },
+  {
+   "id": "quindio",
+   "name": "Deportes Quindío",
+   "short_name": "Quindío",
+   "city": "Armenia",
+   "stadium": "Centenario",
+   "capacity": 20716,
+   "founded": 1951,
+   "colors": {
+    "primary": "#C8102E",
+    "secondary": "#0B4EA2"
+   },
+   "wikipedia": "https://es.wikipedia.org/wiki//wiki/Deportes_Quind%C3%ADo",
+   "active": true
+  },
+  {
+   "id": "real-cartagena",
+   "name": "Real Cartagena",
+   "short_name": "Real Cartagena",
+   "city": "Cartagena de Indias",
+   "stadium": "Olímpico Jaime Morón León",
+   "capacity": 17000,
+   "founded": 1971,
+   "colors": null,
+   "wikipedia": "https://es.wikipedia.org/wiki//wiki/Real_Cartagena",
    "active": true
   },
   {
@@ -407,6 +404,21 @@
    "capacity": null,
    "founded": null,
    "colors": null,
+   "wikipedia": null,
+   "active": false
+  },
+  {
+   "id": "chico",
+   "name": "Boyacá Chicó",
+   "short_name": "Chicó",
+   "city": null,
+   "stadium": null,
+   "capacity": null,
+   "founded": null,
+   "colors": {
+    "primary": "#0B5ED7",
+    "secondary": "#FFFFFF"
+   },
    "wikipedia": null,
    "active": false
   },
@@ -579,6 +591,21 @@
    "active": false
   },
   {
+   "id": "jaguares",
+   "name": "Jaguares",
+   "short_name": "Jaguares",
+   "city": null,
+   "stadium": null,
+   "capacity": null,
+   "founded": null,
+   "colors": {
+    "primary": "#C8102E",
+    "secondary": "#000000"
+   },
+   "wikipedia": null,
+   "active": false
+  },
+  {
    "id": "leones",
    "name": "Leones",
    "short_name": "Leones",
@@ -653,33 +680,6 @@
     "primary": "#FFD100",
     "secondary": "#00843D"
    },
-   "wikipedia": null,
-   "active": false
-  },
-  {
-   "id": "quindio",
-   "name": "Deportes Quindío",
-   "short_name": "Quindío",
-   "city": null,
-   "stadium": null,
-   "capacity": null,
-   "founded": null,
-   "colors": {
-    "primary": "#C8102E",
-    "secondary": "#0B4EA2"
-   },
-   "wikipedia": null,
-   "active": false
-  },
-  {
-   "id": "real-cartagena",
-   "name": "Real Cartagena",
-   "short_name": "Real Cartagena",
-   "city": null,
-   "stadium": null,
-   "capacity": null,
-   "founded": null,
-   "colors": null,
    "wikipedia": null,
    "active": false
   },

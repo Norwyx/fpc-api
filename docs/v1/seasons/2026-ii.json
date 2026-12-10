@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-09T00:38:50Z",
+  "updated": "2026-12-10T04:59:59Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Finalización_2026_(Colombia)"
  },
  "season": {
@@ -10,7 +10,7 @@
   "tournament": "finalizacion",
   "wikipedia": "Torneo Finalización 2026 (Colombia)",
   "start_date": "2026-07-24",
-  "end_date": "2026-12-22",
+  "end_date": "2026-12-16",
   "status": "in_progress"
  },
  "champion": null,
@@ -304,55 +304,55 @@
    "stage": "cuadrangulares",
    "standings": [
     {
-     "team": "medellin",
+     "team": "santafe",
      "position": 1,
-     "played": 5,
+     "played": 6,
      "won": 3,
-     "drawn": 0,
-     "lost": 2,
-     "goals_for": 6,
-     "goals_against": 5,
-     "goal_diff": 1,
-     "points": 9,
+     "drawn": 2,
+     "lost": 1,
+     "goals_for": 8,
+     "goals_against": 3,
+     "goal_diff": 5,
+     "points": 11,
      "bonus": null
     },
     {
-     "team": "santafe",
+     "team": "medellin",
      "position": 2,
-     "played": 5,
-     "won": 2,
-     "drawn": 2,
-     "lost": 1,
+     "played": 6,
+     "won": 3,
+     "drawn": 0,
+     "lost": 3,
      "goals_for": 6,
-     "goals_against": 3,
-     "goal_diff": 3,
-     "points": 8,
+     "goals_against": 7,
+     "goal_diff": -1,
+     "points": 9,
      "bonus": null
     },
     {
      "team": "nacional",
      "position": 3,
-     "played": 5,
+     "played": 6,
      "won": 1,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 1,
-     "goals_for": 5,
-     "goals_against": 5,
+     "goals_for": 7,
+     "goals_against": 7,
      "goal_diff": 0,
-     "points": 6,
+     "points": 7,
      "bonus": null
     },
     {
      "team": "caldas",
      "position": 4,
-     "played": 5,
+     "played": 6,
      "won": 1,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 3,
-     "goals_for": 2,
-     "goals_against": 6,
+     "goals_for": 4,
+     "goals_against": 8,
      "goal_diff": -4,
-     "points": 4,
+     "points": 5,
      "bonus": null
     }
    ]
@@ -362,55 +362,55 @@
    "stage": "cuadrangulares",
    "standings": [
     {
-     "team": "millonarios",
+     "team": "bucaramanga",
      "position": 1,
-     "played": 5,
-     "won": 2,
+     "played": 6,
+     "won": 3,
      "drawn": 2,
      "lost": 1,
-     "goals_for": 5,
-     "goals_against": 2,
-     "goal_diff": 3,
-     "points": 8,
+     "goals_for": 11,
+     "goals_against": 9,
+     "goal_diff": 2,
+     "points": 11,
      "bonus": null
     },
     {
-     "team": "bucaramanga",
+     "team": "millonarios",
      "position": 2,
-     "played": 5,
+     "played": 6,
      "won": 2,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 1,
-     "goals_for": 9,
-     "goals_against": 8,
-     "goal_diff": 1,
-     "points": 8,
+     "goals_for": 7,
+     "goals_against": 4,
+     "goal_diff": 3,
+     "points": 9,
      "bonus": null
     },
     {
      "team": "america",
      "position": 3,
-     "played": 5,
+     "played": 6,
      "won": 1,
      "drawn": 3,
-     "lost": 1,
-     "goals_for": 6,
-     "goals_against": 6,
-     "goal_diff": 0,
+     "lost": 2,
+     "goals_for": 7,
+     "goals_against": 8,
+     "goal_diff": -1,
      "points": 6,
      "bonus": null
     },
     {
      "team": "cali",
      "position": 4,
-     "played": 5,
+     "played": 6,
      "won": 0,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 2,
-     "goals_for": 5,
-     "goals_against": 9,
+     "goals_for": 7,
+     "goals_against": 11,
      "goal_diff": -4,
-     "points": 3,
+     "points": 4,
      "bonus": null
     }
    ]
@@ -3025,10 +3025,10 @@
    "date": "2026-12-09",
    "home": "santafe",
    "away": "medellin",
-   "home_goals": null,
-   "away_goals": null,
+   "home_goals": 2,
+   "away_goals": 0,
    "penalties": null,
-   "status": "scheduled"
+   "status": "played"
   },
   {
    "id": "2026-ii-cuadrangulares-r6-nacional-caldas",
@@ -3038,10 +3038,10 @@
    "date": "2026-12-09",
    "home": "nacional",
    "away": "caldas",
-   "home_goals": null,
-   "away_goals": null,
+   "home_goals": 2,
+   "away_goals": 2,
    "penalties": null,
-   "status": "scheduled"
+   "status": "played"
   },
   {
    "id": "2026-ii-cuadrangulares-r1-bucaramanga-america",
@@ -3181,10 +3181,10 @@
    "date": "2026-12-08",
    "home": "millonarios",
    "away": "cali",
-   "home_goals": null,
-   "away_goals": null,
+   "home_goals": 2,
+   "away_goals": 2,
    "penalties": null,
-   "status": "scheduled"
+   "status": "played"
   },
   {
    "id": "2026-ii-cuadrangulares-r6-america-bucaramanga",
@@ -3194,10 +3194,10 @@
    "date": "2026-12-08",
    "home": "america",
    "away": "bucaramanga",
-   "home_goals": null,
-   "away_goals": null,
+   "home_goals": 1,
+   "away_goals": 2,
    "penalties": null,
-   "status": "scheduled"
+   "status": "played"
   }
  ],
  "scorers": [
@@ -3205,18 +3205,24 @@
    "player_name": "Luciano Pons",
    "team": "bucaramanga",
    "goals": 12,
-   "played": 22
+   "played": 23
   },
   {
    "player_name": "Emerson Batalla",
    "team": "bucaramanga",
-   "goals": 11,
-   "played": 23
+   "goals": 12,
+   "played": 24
   },
   {
    "player_name": "Yeison Guzmán",
    "team": "america",
    "goals": 11,
+   "played": 24
+  },
+  {
+   "player_name": "Franco Fagúndez",
+   "team": "santafe",
+   "goals": 9,
    "played": 23
   },
   {
@@ -3229,11 +3235,11 @@
    "player_name": "Nahuel Bustos",
    "team": "santafe",
    "goals": 8,
-   "played": 17
+   "played": 18
   },
   {
-   "player_name": "Franco Fagúndez",
-   "team": "santafe",
+   "player_name": "Dayro Moreno",
+   "team": "caldas",
    "goals": 8,
    "played": 22
   },
@@ -3241,13 +3247,7 @@
    "player_name": "Andrés Sarmiento",
    "team": "nacional",
    "goals": 7,
-   "played": 19
-  },
-  {
-   "player_name": "Dayro Moreno",
-   "team": "caldas",
-   "goals": 7,
-   "played": 21
+   "played": 20
   },
   {
    "player_name": "Andrés Rentería",
@@ -3259,7 +3259,7 @@
    "player_name": "Eduard Bello",
    "team": "cali",
    "goals": 6,
-   "played": 16
+   "played": 17
   }
  ],
  "assists": []
