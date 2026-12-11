@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-10T05:00:19Z",
+  "updated": "2026-12-11T07:05:18Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -2326,15 +2326,6 @@
    "id": "dilan-villarreal-sub-20"
   },
   {
-   "name": "Juan David Ríos",
-   "team": "junior",
-   "position": "MF",
-   "shirt_number": 14,
-   "age": 35,
-   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "juan-david-rios"
-  },
-  {
    "name": "Kevin Pérez",
    "team": "junior",
    "position": "MF",
@@ -3586,6 +3577,15 @@
    "id": "ramiro-morales"
   },
   {
+   "name": "Juan Carlos Revollo",
+   "team": "pasto",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 18,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "juan-carlos-revollo"
+  },
+  {
    "name": "Miguel Pernía",
    "team": "pasto",
    "position": "DF",
@@ -3622,6 +3622,15 @@
    "id": "kevin-santacruz"
   },
   {
+   "name": "José Solarte",
+   "team": "pasto",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 17,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "jose-solarte"
+  },
+  {
    "name": "Kevin Castro",
    "team": "pasto",
    "position": "MF",
@@ -3638,6 +3647,15 @@
    "age": 21,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
    "id": "mateo-santamaria"
+  },
+  {
+   "name": "Frank Castañeda",
+   "team": "pasto",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 32,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "frank-castaneda"
   },
   {
    "name": "Patrick Preciado",
