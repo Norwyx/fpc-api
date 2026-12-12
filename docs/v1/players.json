@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-11T07:05:18Z",
+  "updated": "2026-12-12T07:02:38Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -269,7 +269,7 @@
    "team": "alianza",
    "position": "GK",
    "shirt_number": 12,
-   "age": 33,
+   "age": 34,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "juan-chaverra"
   },
@@ -317,15 +317,6 @@
    "age": 35,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "pedro-franco"
-  },
-  {
-   "name": "Yilson Rosales",
-   "team": "alianza",
-   "position": "DF",
-   "shirt_number": 16,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "yilson-rosales"
   },
   {
    "name": "Jesús Figueroa",
@@ -400,15 +391,6 @@
    "id": "charly-villegas"
   },
   {
-   "name": "Carlos Esparragoza",
-   "team": "alianza",
-   "position": "MF",
-   "shirt_number": 15,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "carlos-esparragoza"
-  },
-  {
    "name": "Fabian Cantillo",
    "team": "alianza",
    "position": "MF",
@@ -425,15 +407,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "josy-perez"
-  },
-  {
-   "name": "Yeiner Londoño",
-   "team": "alianza",
-   "position": "MF",
-   "shirt_number": 27,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "yeiner-londono"
   },
   {
    "name": "Leyner Palacios",
@@ -638,7 +611,7 @@
    "team": "america",
    "position": "MF",
    "shirt_number": 5,
-   "age": 21,
+   "age": 22,
    "source": "https://es.wikipedia.org/wiki/América_de_Cali",
    "id": "josen-escobar"
   },
@@ -1043,7 +1016,7 @@
    "team": "caldas",
    "position": "GK",
    "shirt_number": 12,
-   "age": 28,
+   "age": 29,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "jesus-camargo"
   },
@@ -1223,7 +1196,7 @@
    "team": "caldas",
    "position": "MF",
    "shirt_number": 42,
-   "age": 25,
+   "age": 26,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "jader-quinones"
   },
@@ -1259,7 +1232,7 @@
    "team": "caldas",
    "position": "FW",
    "shirt_number": 21,
-   "age": 19,
+   "age": 20,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "helieyker-guzman"
   },
@@ -2983,15 +2956,6 @@
    "id": "jorge-arias-4"
   },
   {
-   "name": "Danovis Banguero",
-   "team": "millonarios",
-   "position": "DF",
-   "shirt_number": 20,
-   "age": 37,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "danovis-banguero"
-  },
-  {
    "name": "Sebastián Valencia",
    "team": "millonarios",
    "position": "DF",
@@ -3055,15 +3019,6 @@
    "id": "daniel-ruiz"
   },
   {
-   "name": "David Mackalister Silva 2.º",
-   "team": "millonarios",
-   "position": "MF",
-   "shirt_number": 14,
-   "age": 39,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "david-mackalister-silva-2"
-  },
-  {
    "name": "Rodrigo Ureña",
    "team": "millonarios",
    "position": "MF",
@@ -3082,24 +3037,6 @@
    "id": "mateo-garcia"
   },
   {
-   "name": "Darwin Quintero",
-   "team": "millonarios",
-   "position": "MF",
-   "shirt_number": 25,
-   "age": 39,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "darwin-quintero"
-  },
-  {
-   "name": "Stiven Vega 7.º",
-   "team": "millonarios",
-   "position": "MF",
-   "shirt_number": 28,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "stiven-vega-7"
-  },
-  {
    "name": "Sebastián del Castillo",
    "team": "millonarios",
    "position": "MF",
@@ -3107,24 +3044,6 @@
    "age": 21,
    "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
    "id": "sebastian-del-castillo"
-  },
-  {
-   "name": "Leonai Souza",
-   "team": "millonarios",
-   "position": "MF",
-   "shirt_number": 55,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "leonai-souza"
-  },
-  {
-   "name": "Juan Carlos Pereira",
-   "team": "millonarios",
-   "position": "MF",
-   "shirt_number": null,
-   "age": 33,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "juan-carlos-pereira"
   },
   {
    "name": "Andrey Estupiñán",
@@ -3154,15 +3073,6 @@
    "id": "leonardo-castro-5"
   },
   {
-   "name": "Julián Angulo",
-   "team": "millonarios",
-   "position": "FW",
-   "shirt_number": 24,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "julian-angulo"
-  },
-  {
    "name": "Rodrigo Contreras",
    "team": "millonarios",
    "position": "FW",
@@ -3179,15 +3089,6 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
    "id": "sebastian-mosquera"
-  },
-  {
-   "name": "Santiago Giordana",
-   "team": "millonarios",
-   "position": "FW",
-   "shirt_number": null,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "santiago-giordana"
   },
   {
    "name": "Jhostin Díaz",
@@ -3242,6 +3143,15 @@
    "age": 18,
    "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
    "id": "yeiner-romero"
+  },
+  {
+   "name": "Merlín Riascos",
+   "team": "millonarios",
+   "position": "FW",
+   "shirt_number": 40,
+   "age": 17,
+   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
+   "id": "merlin-riascos"
   },
   {
    "name": "Luis Marquinez",
