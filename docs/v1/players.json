@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-13T05:35:51Z",
+  "updated": "2026-12-14T04:57:46Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -584,7 +584,7 @@
    "team": "america",
    "position": "DF",
    "shirt_number": 26,
-   "age": 29,
+   "age": 30,
    "source": "https://es.wikipedia.org/wiki/América_de_Cali",
    "id": "yhorman-hurtado"
   },
@@ -2038,15 +2038,6 @@
    "id": "carlos-vivas"
   },
   {
-   "name": "Mateo Rodas",
-   "team": "internacional-bogota",
-   "position": "DF",
-   "shirt_number": 4,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "mateo-rodas"
-  },
-  {
    "name": "Miguel Amaya",
    "team": "internacional-bogota",
    "position": "DF",
@@ -2992,6 +2983,15 @@
    "id": "darwin-cortes"
   },
   {
+   "name": "Jhoan Hernández",
+   "team": "millonarios",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
+   "id": "jhoan-hernandez"
+  },
+  {
    "name": "Juan Guillermo Cuadrado",
    "team": "millonarios",
    "position": "MF",
@@ -3467,15 +3467,6 @@
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
    "id": "frank-martinez"
-  },
-  {
-   "name": "Ramiro Morales",
-   "team": "pasto",
-   "position": "DF",
-   "shirt_number": null,
-   "age": 21,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
-   "id": "ramiro-morales"
   },
   {
    "name": "Juan Carlos Revollo",

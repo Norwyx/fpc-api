@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-13T05:35:30Z",
+  "updated": "2026-12-14T04:57:18Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Finalización_2026_(Colombia)"
  },
  "season": {
@@ -3198,17 +3198,30 @@
    "away_goals": 2,
    "penalties": null,
    "status": "played"
+  },
+  {
+   "id": "2026-ii-final-santafe-bucaramanga-1",
+   "stage": "final",
+   "round": null,
+   "leg": 1,
+   "date": "2026-12-13",
+   "home": "santafe",
+   "away": "bucaramanga",
+   "home_goals": 0,
+   "away_goals": 2,
+   "penalties": null,
+   "status": "played"
   }
  ],
  "scorers": [
   {
-   "player_name": "Luciano Pons",
+   "player_name": "Emerson Batalla",
    "team": "bucaramanga",
-   "goals": 12,
-   "played": 23
+   "goals": 13,
+   "played": 25
   },
   {
-   "player_name": "Emerson Batalla",
+   "player_name": "Luciano Pons",
    "team": "bucaramanga",
    "goals": 12,
    "played": 24
@@ -3223,7 +3236,7 @@
    "player_name": "Franco Fagúndez",
    "team": "santafe",
    "goals": 9,
-   "played": 23
+   "played": 24
   },
   {
    "player_name": "Alfredo Morelos",
@@ -3235,7 +3248,7 @@
    "player_name": "Nahuel Bustos",
    "team": "santafe",
    "goals": 8,
-   "played": 18
+   "played": 19
   },
   {
    "player_name": "Dayro Moreno",
