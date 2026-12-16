@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-15T11:15:20Z",
+  "updated": "2026-12-16T06:57:38Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Apertura_2003_(Colombia)"
  },
  "season": {
@@ -2379,11 +2379,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-caldas-medellin",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-caldas-medellin",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-03",
    "home": "caldas",
    "away": "medellin",
    "home_goals": 3,
@@ -2392,11 +2392,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-envigado-tolima",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-envigado-tolima",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-04",
    "home": "envigado",
    "away": "tolima",
    "home_goals": 2,
@@ -2405,11 +2405,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-centauros-cali",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-centauros-cali",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-04",
    "home": "centauros",
    "away": "cali",
    "home_goals": 2,
@@ -2418,11 +2418,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-cortulua-junior",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-cortulua-junior",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-04",
    "home": "cortulua",
    "away": "junior",
    "home_goals": 0,
@@ -2431,11 +2431,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-america-pasto",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-america-pasto",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-04",
    "home": "america",
    "away": "pasto",
    "home_goals": 1,
@@ -2444,11 +2444,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-millonarios-quindio",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-millonarios-quindio",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-04",
    "home": "millonarios",
    "away": "quindio",
    "home_goals": 1,
@@ -2457,11 +2457,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-huila-bucaramanga",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-huila-bucaramanga",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-04",
    "home": "huila",
    "away": "bucaramanga",
    "home_goals": 2,
@@ -2470,11 +2470,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-magdalena-santafe",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-magdalena-santafe",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-04",
    "home": "magdalena",
    "away": "santafe",
    "home_goals": 1,
@@ -2483,11 +2483,11 @@
    "status": "played"
   },
   {
-   "id": "2003-i-regular-r18-nacional-pereira",
-   "stage": "regular",
-   "round": 18,
+   "id": "2003-i-playoffs-nacional-pereira",
+   "stage": "playoffs",
+   "round": null,
    "leg": null,
-   "date": null,
+   "date": "2003-05-04",
    "home": "nacional",
    "away": "pereira",
    "home_goals": 0,
