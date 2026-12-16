@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-16T06:59:58Z",
+  "updated": "2026-12-16T22:08:53Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -65,15 +65,6 @@
    "age": 36,
    "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
    "id": "andres-mosquera-guardia"
-  },
-  {
-   "name": "Jhon Meléndez",
-   "team": "aguilas",
-   "position": "DF",
-   "shirt_number": 13,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
-   "id": "jhon-melendez"
   },
   {
    "name": "Alberto Higgins",
@@ -175,15 +166,6 @@
    "id": "fabian-charales"
   },
   {
-   "name": "Matías Ramírez",
-   "team": "aguilas",
-   "position": "MF",
-   "shirt_number": 16,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
-   "id": "matias-ramirez"
-  },
-  {
    "name": "Frank Lozano",
    "team": "aguilas",
    "position": "MF",
@@ -245,24 +227,6 @@
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
    "id": "tomas-blandon"
-  },
-  {
-   "name": "Andrés Carreño",
-   "team": "aguilas",
-   "position": "FW",
-   "shirt_number": 18,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
-   "id": "andres-carreno"
-  },
-  {
-   "name": "Ricardo Márquez",
-   "team": "aguilas",
-   "position": "FW",
-   "shirt_number": 21,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
-   "id": "ricardo-marquez"
   },
   {
    "name": "Juan Chaverra",
@@ -3478,6 +3442,15 @@
    "id": "juan-carlos-revollo"
   },
   {
+   "name": "Francisco Meza",
+   "team": "pasto",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 35,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "francisco-meza"
+  },
+  {
    "name": "Miguel Pernía",
    "team": "pasto",
    "position": "DF",
@@ -4720,15 +4693,6 @@
    "id": "jherson-mosquera"
   },
   {
-   "name": "Yordan Osorio",
-   "team": "tolima",
-   "position": "DF",
-   "shirt_number": 71,
-   "age": 32,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "yordan-osorio"
-  },
-  {
    "name": "Cristian Trujillo",
    "team": "tolima",
    "position": "MF",
@@ -4808,15 +4772,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
    "id": "luis-sandoval"
-  },
-  {
-   "name": "Sergio Aguayo",
-   "team": "tolima",
-   "position": "FW",
-   "shirt_number": 15,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "sergio-aguayo"
   },
   {
    "name": "Kelvin Flórez",
