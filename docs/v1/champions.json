@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-16T22:04:07Z",
+  "updated": "2026-12-17T18:50:53Z",
   "source": "https://es.wikipedia.org/wiki/Categoría_Primera_A"
  },
  "champions": [
@@ -1115,6 +1115,17 @@
    "runner_up_name": "Atlético Nacional",
    "score": "3:0 0:1",
    "top_scorer": "Andrey Estupiñán Luis Muriel"
+  },
+  {
+   "season_id": "2026-ii",
+   "year": 2026,
+   "tournament": "finalizacion",
+   "champion": "santafe",
+   "champion_name": "Santa Fe",
+   "runner_up": "bucaramanga",
+   "runner_up_name": "Atlético Bucaramanga",
+   "score": "0:2 3:1 (4:3 pen. )",
+   "top_scorer": "Emerson Batalla"
   }
  ]
 }

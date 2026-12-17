@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-16T22:08:53Z",
+  "updated": "2026-12-17T18:55:21Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -1228,13 +1228,13 @@
    "id": "jose-moya"
   },
   {
-   "name": "Fercho Álvarez",
+   "name": "Fernando Álvarez",
    "team": "cali",
    "position": "DF",
    "shirt_number": 4,
    "age": 23,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
-   "id": "fercho-alvarez"
+   "id": "fernando-alvarez"
   },
   {
    "name": "Gustavo Cuéllar",
@@ -1352,15 +1352,6 @@
    "age": 29,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
    "id": "nicolas-benedetti"
-  },
-  {
-   "name": "Steven Rodríguez",
-   "team": "cali",
-   "position": "FW",
-   "shirt_number": 23,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
-   "id": "steven-rodriguez"
   },
   {
    "name": "Kalazán Suárez",
@@ -1745,7 +1736,7 @@
    "team": "cucuta",
    "position": "FW",
    "shirt_number": 32,
-   "age": 33,
+   "age": 34,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "jonathan-agudelo"
   },
@@ -2569,13 +2560,13 @@
    "id": "kevin-rincon"
   },
   {
-   "name": "Salvador Ichazo",
-   "team": "medellin",
-   "position": "GK",
-   "shirt_number": 1,
-   "age": 34,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "salvador-ichazo"
+   "name": "Deyman Cortés",
+   "team": "llaneros",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
+   "id": "deyman-cortes"
   },
   {
    "name": "Simón Romero",
@@ -2594,15 +2585,6 @@
    "age": 34,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "eder-chaux"
-  },
-  {
-   "name": "Kevin Mantilla",
-   "team": "medellin",
-   "position": "DF",
-   "shirt_number": 4,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "kevin-mantilla"
   },
   {
    "name": "Joaquín Varela",
@@ -2704,15 +2686,6 @@
    "id": "daniel-catano"
   },
   {
-   "name": "Baldomero Perlaza",
-   "team": "medellin",
-   "position": "MF",
-   "shirt_number": 14,
-   "age": 34,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "baldomero-perlaza"
-  },
-  {
    "name": "Luis Maturana",
    "team": "medellin",
    "position": "MF",
@@ -2747,15 +2720,6 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "agustin-martegani"
-  },
-  {
-   "name": "Diego Moreno",
-   "team": "medellin",
-   "position": "MF",
-   "shirt_number": 31,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "diego-moreno"
   },
   {
    "name": "Keiner Klinger",
@@ -2828,15 +2792,6 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "carlos-lucumi"
-  },
-  {
-   "name": "Enzo Larrosa",
-   "team": "medellin",
-   "position": "FW",
-   "shirt_number": 90,
-   "age": 25,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "enzo-larrosa"
   },
   {
    "name": "Javier Burrai",
@@ -3451,6 +3406,15 @@
    "id": "francisco-meza"
   },
   {
+   "name": "Mateo Rodas",
+   "team": "pasto",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 28,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "mateo-rodas"
+  },
+  {
    "name": "Miguel Pernía",
    "team": "pasto",
    "position": "DF",
@@ -3541,6 +3505,15 @@
    "id": "luther-rueda"
   },
   {
+   "name": "Kleiton Cuéllar",
+   "team": "pasto",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "kleiton-cuellar"
+  },
+  {
    "name": "Anthony Lozano",
    "team": "pasto",
    "position": "FW",
@@ -3593,15 +3566,6 @@
    "age": 21,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "julian-bazan"
-  },
-  {
-   "name": "Danilo Ortiz",
-   "team": "pereira",
-   "position": "DF",
-   "shirt_number": 6,
-   "age": 34,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
-   "id": "danilo-ortiz"
   },
   {
    "name": "Santiago Aguilar",
@@ -3683,15 +3647,6 @@
    "age": 32,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "sebastian-acosta"
-  },
-  {
-   "name": "Jhon Largacha",
-   "team": "pereira",
-   "position": "MF",
-   "shirt_number": 11,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
-   "id": "jhon-largacha"
   },
   {
    "name": "Ederson Moreno",
@@ -3811,13 +3766,13 @@
    "id": "jhovanny-delgado"
   },
   {
-   "name": "Santiago Roa 3.º",
+   "name": "Santiago Roa 2.º",
    "team": "quindio",
    "position": "DF",
    "shirt_number": 5,
    "age": 31,
    "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "santiago-roa-3"
+   "id": "santiago-roa-2"
   },
   {
    "name": "Luis Rodrigo Morán",
@@ -3989,15 +3944,6 @@
    "age": 21,
    "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
    "id": "cristian-david-correa"
-  },
-  {
-   "name": "José David Lloreda 2.º",
-   "team": "quindio",
-   "position": "FW",
-   "shirt_number": 7,
-   "age": 32,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "jose-david-lloreda-2"
   },
   {
    "name": "Miller Bacca",
@@ -4178,6 +4124,15 @@
    "age": 25,
    "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
    "id": "luis-guevara"
+  },
+  {
+   "name": "Jhonatan Ríos",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 13,
+   "age": 19,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "jhonatan-rios"
   },
   {
    "name": "Didier Pino",
@@ -4405,15 +4360,6 @@
    "id": "emanuel-olivera"
   },
   {
-   "name": "Jeison Angulo",
-   "team": "santafe",
-   "position": "DF",
-   "shirt_number": 24,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "jeison-angulo"
-  },
-  {
    "name": "Christian Mafla",
    "team": "santafe",
    "position": "DF",
@@ -4493,24 +4439,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
    "id": "maximiliano-lovera"
-  },
-  {
-   "name": "Yílmar Velásquez",
-   "team": "santafe",
-   "position": "MF",
-   "shirt_number": 20,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "yilmar-velasquez"
-  },
-  {
-   "name": "Ewil Murillo",
-   "team": "santafe",
-   "position": "MF",
-   "shirt_number": 21,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "ewil-murillo"
   },
   {
    "name": "Omar Fernández",

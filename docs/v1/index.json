@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-16T22:08:53Z",
+  "updated": "2026-12-17T18:55:21Z",
   "name": "FPC API",
   "description": "API pública de datos del fútbol profesional colombiano (Categoría Primera A)",
   "license": "MIT (código) · CC BY-SA 4.0 (datos, de Wikipedia)"
@@ -951,9 +951,9 @@
    "id": "2026-ii",
    "year": 2026,
    "tournament": "finalizacion",
-   "status": "in_progress",
-   "champion": null,
-   "n_matches": 215,
+   "status": "completed",
+   "champion": "santafe",
+   "n_matches": 216,
    "url": "/v1/seasons/2026-ii.json"
   }
  ]
