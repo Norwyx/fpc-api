@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-17T18:55:21Z",
+  "updated": "2026-12-18T18:45:55Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -517,15 +517,6 @@
    "id": "marcos-mina"
   },
   {
-   "name": "Brayan Correa",
-   "team": "america",
-   "position": "DF",
-   "shirt_number": 16,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/América_de_Cali",
-   "id": "brayan-correa"
-  },
-  {
    "name": "Nicolás Hernández",
    "team": "america",
    "position": "DF",
@@ -733,15 +724,6 @@
    "id": "cristopher-fiermarin"
   },
   {
-   "name": "Martín Rea",
-   "team": "bucaramanga",
-   "position": "DF",
-   "shirt_number": 3,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
-   "id": "martin-rea"
-  },
-  {
    "name": "Jose Garcia",
    "team": "bucaramanga",
    "position": "DF",
@@ -769,15 +751,6 @@
    "id": "nilson-castrillon"
   },
   {
-   "name": "Freddy Hinestroza",
-   "team": "bucaramanga",
-   "position": "DF",
-   "shirt_number": 8,
-   "age": 36,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
-   "id": "freddy-hinestroza"
-  },
-  {
    "name": "Emmanuel Largacha",
    "team": "bucaramanga",
    "position": "DF",
@@ -785,15 +758,6 @@
    "age": 18,
    "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
    "id": "emmanuel-largacha"
-  },
-  {
-   "name": "Aldair Gutiérrez",
-   "team": "bucaramanga",
-   "position": "DF",
-   "shirt_number": 19,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
-   "id": "aldair-gutierrez"
   },
   {
    "name": "Carlos Romaña",
@@ -902,15 +866,6 @@
    "age": 25,
    "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
    "id": "brandon-caicedo"
-  },
-  {
-   "name": "Jhon Fredy Salazar",
-   "team": "bucaramanga",
-   "position": "FW",
-   "shirt_number": 11,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
-   "id": "jhon-fredy-salazar"
   },
   {
    "name": "Keysson Quinto",
@@ -1768,15 +1723,6 @@
    "id": "michael-barragan"
   },
   {
-   "name": "Andrés Copete",
-   "team": "fortaleza",
-   "position": "DF",
-   "shirt_number": 2,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "andres-copete"
-  },
-  {
    "name": "Santiago Cabezas",
    "team": "fortaleza",
    "position": "DF",
@@ -1858,15 +1804,6 @@
    "id": "jhon-velasquez"
   },
   {
-   "name": "Andy Batioja",
-   "team": "fortaleza",
-   "position": "MF",
-   "shirt_number": 11,
-   "age": 20,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "andy-batioja"
-  },
-  {
    "name": "Kevin Balanta",
    "team": "fortaleza",
    "position": "MF",
@@ -1894,15 +1831,6 @@
    "id": "santiago-vivas"
   },
   {
-   "name": "Jhon Solís",
-   "team": "fortaleza",
-   "position": "MF",
-   "shirt_number": 30,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "jhon-solis"
-  },
-  {
    "name": "Jerónimo Velásquez",
    "team": "fortaleza",
    "position": "MF",
@@ -1928,15 +1856,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
    "id": "italo-montano"
-  },
-  {
-   "name": "Franco Pulicastro",
-   "team": "fortaleza",
-   "position": "FW",
-   "shirt_number": 19,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "franco-pulicastro"
   },
   {
    "name": "Jhonier Blanco",
@@ -2227,6 +2146,15 @@
    "id": "jermein-pena"
   },
   {
+   "name": "Howell Mena",
+   "team": "junior",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 25,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "howell-mena"
+  },
+  {
    "name": "Junior Hernández",
    "team": "junior",
    "position": "DF",
@@ -2371,6 +2299,15 @@
    "id": "bryan-castrillon"
   },
   {
+   "name": "Steven Rodríguez",
+   "team": "junior",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 28,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "steven-rodriguez"
+  },
+  {
    "name": "Sebastián Araújo",
    "team": "junior",
    "position": "GK",
@@ -2432,6 +2369,15 @@
    "age": null,
    "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
    "id": "emilio-pardo"
+  },
+  {
+   "name": "Julián Rodríguez",
+   "team": "llaneros",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 23,
+   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
+   "id": "julian-rodriguez"
   },
   {
    "name": "Geovan Montes",
@@ -3343,15 +3289,6 @@
    "id": "ian-poveda"
   },
   {
-   "name": "Ederson Cabezas",
-   "team": "pasto",
-   "position": "GK",
-   "shirt_number": 1,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
-   "id": "ederson-cabezas"
-  },
-  {
    "name": "Luis Marquinez",
    "team": "pasto",
    "position": "GK",
@@ -3368,6 +3305,15 @@
    "age": 29,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
    "id": "victor-cabezas"
+  },
+  {
+   "name": "Gastón Guruceaga",
+   "team": "pasto",
+   "position": "GK",
+   "shirt_number": null,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "gaston-guruceaga"
   },
   {
    "name": "Heiler Moreno",
@@ -4306,15 +4252,6 @@
    "id": "jhoyler-andrades"
   },
   {
-   "name": "Juan Quintero",
-   "team": "santafe",
-   "position": "DF",
-   "shirt_number": 2,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "juan-quintero"
-  },
-  {
    "name": "Víctor Moreno",
    "team": "santafe",
    "position": "DF",
@@ -4322,15 +4259,6 @@
    "age": 32,
    "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
    "id": "victor-moreno"
-  },
-  {
-   "name": "Mateo Puerta",
-   "team": "santafe",
-   "position": "DF",
-   "shirt_number": 4,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "mateo-puerta"
   },
   {
    "name": "Helibelton Palacios",
@@ -4387,15 +4315,6 @@
    "id": "jean-carlos-caicedo"
   },
   {
-   "name": "Kilian Toscano",
-   "team": "santafe",
-   "position": "MF",
-   "shirt_number": 6,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "kilian-toscano"
-  },
-  {
    "name": "Jhojan Torres",
    "team": "santafe",
    "position": "MF",
@@ -4412,15 +4331,6 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
    "id": "franco-fagundez"
-  },
-  {
-   "name": "Alexis Zapata",
-   "team": "santafe",
-   "position": "MF",
-   "shirt_number": 10,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "alexis-zapata"
   },
   {
    "name": "Daniel Torres",
@@ -4549,42 +4459,6 @@
    "id": "gali-jose-balanta"
   },
   {
-   "name": "Miguel Ortega",
-   "team": "tolima",
-   "position": "GK",
-   "shirt_number": 70,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "miguel-ortega"
-  },
-  {
-   "name": "Anderson Angulo",
-   "team": "tolima",
-   "position": "DF",
-   "shirt_number": 2,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "anderson-angulo"
-  },
-  {
-   "name": "Jan Carlos Angulo",
-   "team": "tolima",
-   "position": "DF",
-   "shirt_number": 3,
-   "age": 25,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "jan-carlos-angulo"
-  },
-  {
-   "name": "Daniel Pedrozo",
-   "team": "tolima",
-   "position": "DF",
-   "shirt_number": 4,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "daniel-pedrozo"
-  },
-  {
    "name": "Juan José Mera",
    "team": "tolima",
    "position": "DF",
@@ -4691,15 +4565,6 @@
    "age": 23,
    "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
    "id": "jorge-hurtado"
-  },
-  {
-   "name": "Luis Sandoval",
-   "team": "tolima",
-   "position": "FW",
-   "shirt_number": 9,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "luis-sandoval"
   },
   {
    "name": "Kelvin Flórez",
