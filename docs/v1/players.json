@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-18T18:45:55Z",
+  "updated": "2026-12-19T18:13:52Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -2155,6 +2155,15 @@
    "id": "howell-mena"
   },
   {
+   "name": "Francisco Calvo",
+   "team": "junior",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 34,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "francisco-calvo"
+  },
+  {
    "name": "Junior Hernández",
    "team": "junior",
    "position": "DF",
@@ -3703,15 +3712,6 @@
    "id": "mauricio-castano"
   },
   {
-   "name": "Jhovanny Delgado",
-   "team": "quindio",
-   "position": "DF",
-   "shirt_number": 4,
-   "age": null,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "jhovanny-delgado"
-  },
-  {
    "name": "Santiago Roa 2.º",
    "team": "quindio",
    "position": "DF",
@@ -3728,15 +3728,6 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
    "id": "luis-rodrigo-moran"
-  },
-  {
-   "name": "Yosimarc Torres",
-   "team": "quindio",
-   "position": "DF",
-   "shirt_number": 16,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "yosimarc-torres"
   },
   {
    "name": "Jaminson Sandoval",
@@ -3764,24 +3755,6 @@
    "age": 31,
    "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
    "id": "martin-payares"
-  },
-  {
-   "name": "José Samuel Ortiz",
-   "team": "quindio",
-   "position": "DF",
-   "shirt_number": 28,
-   "age": null,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "jose-samuel-ortiz"
-  },
-  {
-   "name": "Christian Andrade",
-   "team": "quindio",
-   "position": "DF",
-   "shirt_number": null,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "christian-andrade"
   },
   {
    "name": "Hermen Landázuri",
@@ -3845,6 +3818,15 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
    "id": "felix-mosquera"
+  },
+  {
+   "name": "Yosimarc Torres",
+   "team": "quindio",
+   "position": "MF",
+   "shirt_number": 16,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
+   "id": "yosimarc-torres"
   },
   {
    "name": "Jhonier Viveros",
@@ -3955,15 +3937,6 @@
    "id": "humberto-garcia"
   },
   {
-   "name": "Samuel Barco",
-   "team": "real-cartagena",
-   "position": "DF",
-   "shirt_number": 4,
-   "age": 20,
-   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
-   "id": "samuel-barco"
-  },
-  {
    "name": "Andrés Escobar",
    "team": "real-cartagena",
    "position": "DF",
@@ -4036,15 +4009,6 @@
    "id": "marlon-balanta-real-cartagena"
   },
   {
-   "name": "Carlos Paternina",
-   "team": "real-cartagena",
-   "position": "DF",
-   "shirt_number": null,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
-   "id": "carlos-paternina"
-  },
-  {
    "name": "Jheison Solarte",
    "team": "real-cartagena",
    "position": "MF",
@@ -4052,15 +4016,6 @@
    "age": 25,
    "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
    "id": "jheison-solarte"
-  },
-  {
-   "name": "Jarlan Barrera",
-   "team": "real-cartagena",
-   "position": "MF",
-   "shirt_number": 7,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
-   "id": "jarlan-barrera"
   },
   {
    "name": "Luis Guevara",
@@ -4088,6 +4043,15 @@
    "age": 31,
    "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
    "id": "didier-pino"
+  },
+  {
+   "name": "Jean Pineda",
+   "team": "real-cartagena",
+   "position": "MF",
+   "shirt_number": 16,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "jean-pineda"
   },
   {
    "name": "Juan Pablo Gallego",
@@ -4135,15 +4099,6 @@
    "id": "edison-lopez"
   },
   {
-   "name": "Jean Pineda",
-   "team": "real-cartagena",
-   "position": "MF",
-   "shirt_number": null,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
-   "id": "jean-pineda"
-  },
-  {
    "name": "Janeth Alemán",
    "team": "real-cartagena",
    "position": "FW",
@@ -4187,15 +4142,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
    "id": "diego-castillo"
-  },
-  {
-   "name": "Jerson Cáceres",
-   "team": "real-cartagena",
-   "position": "FW",
-   "shirt_number": null,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
-   "id": "jerson-caceres"
   },
   {
    "name": "Andrés Mosquera",
@@ -4349,6 +4295,15 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
    "id": "maximiliano-lovera"
+  },
+  {
+   "name": "Andrés Amaya",
+   "team": "santafe",
+   "position": "MF",
+   "shirt_number": 22,
+   "age": 25,
+   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
+   "id": "andres-amaya"
   },
   {
    "name": "Omar Fernández",
