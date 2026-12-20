@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-19T18:13:52Z",
+  "updated": "2026-12-20T18:15:25Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -413,7 +413,7 @@
    "team": "alianza",
    "position": "FW",
    "shirt_number": 19,
-   "age": 21,
+   "age": 22,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "francesco-fiorelli"
   },
@@ -1844,7 +1844,7 @@
    "team": "fortaleza",
    "position": "MF",
    "shirt_number": null,
-   "age": 33,
+   "age": 34,
    "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
    "id": "mariano-vazquez"
   },
@@ -2389,6 +2389,15 @@
    "id": "julian-rodriguez"
   },
   {
+   "name": "Santiago Noreña",
+   "team": "llaneros",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 28,
+   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
+   "id": "santiago-norena"
+  },
+  {
    "name": "Geovan Montes",
    "team": "llaneros",
    "position": "DF",
@@ -2537,7 +2546,7 @@
    "team": "medellin",
    "position": "GK",
    "shirt_number": 25,
-   "age": 34,
+   "age": 35,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "eder-chaux"
   },
