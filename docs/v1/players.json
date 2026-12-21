@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-20T18:15:25Z",
+  "updated": "2026-12-21T22:03:35Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -454,15 +454,6 @@
    "id": "sebastian-ramirez"
   },
   {
-   "name": "Jean Fernandes",
-   "team": "america",
-   "position": "GK",
-   "shirt_number": 1,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/América_de_Cali",
-   "id": "jean-fernandes"
-  },
-  {
    "name": "Juan Pablo Montoya",
    "team": "america",
    "position": "GK",
@@ -488,15 +479,6 @@
    "age": 30,
    "source": "https://es.wikipedia.org/wiki/América_de_Cali",
    "id": "marlon-torres"
-  },
-  {
-   "name": "Dany Rosero",
-   "team": "america",
-   "position": "DF",
-   "shirt_number": 3,
-   "age": 33,
-   "source": "https://es.wikipedia.org/wiki/América_de_Cali",
-   "id": "dany-rosero"
   },
   {
    "name": "Mateo Castillo",
@@ -940,15 +922,6 @@
    "id": "jesus-camargo"
   },
   {
-   "name": "Jorge Cardona",
-   "team": "caldas",
-   "position": "DF",
-   "shirt_number": 2,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Once_Caldas",
-   "id": "jorge-cardona"
-  },
-  {
    "name": "Andrés Correa",
    "team": "caldas",
    "position": "DF",
@@ -983,15 +956,6 @@
    "age": 36,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "jaider-riquett"
-  },
-  {
-   "name": "Juan David Cuesta",
-   "team": "caldas",
-   "position": "DF",
-   "shirt_number": 22,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Once_Caldas",
-   "id": "juan-david-cuesta"
   },
   {
    "name": "Daniel Londoño",
@@ -1048,15 +1012,6 @@
    "id": "michael-barrios"
   },
   {
-   "name": "Jaime Alvarado",
-   "team": "caldas",
-   "position": "MF",
-   "shirt_number": 15,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Once_Caldas",
-   "id": "jaime-alvarado"
-  },
-  {
    "name": "Tomás García",
    "team": "caldas",
    "position": "MF",
@@ -1091,15 +1046,6 @@
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "kevin-villada"
-  },
-  {
-   "name": "Mateo Zuleta",
-   "team": "caldas",
-   "position": "MF",
-   "shirt_number": 28,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Once_Caldas",
-   "id": "mateo-zuleta"
   },
   {
    "name": "Rafael Acuña",
@@ -2533,6 +2479,15 @@
    "id": "deyman-cortes"
   },
   {
+   "name": "Faber Gil",
+   "team": "llaneros",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
+   "id": "faber-gil"
+  },
+  {
    "name": "Simón Romero",
    "team": "medellin",
    "position": "GK",
@@ -2915,7 +2870,7 @@
    "team": "millonarios",
    "position": "MF",
    "shirt_number": 30,
-   "age": 21,
+   "age": 22,
    "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
    "id": "sebastian-del-castillo"
   },
