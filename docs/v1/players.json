@@ -1,11 +1,10 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-21T22:03:35Z",
+  "updated": "2026-12-22T20:19:29Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
-   "homónimos 'kevin-londono' en ['bucaramanga', 'cucuta']: ids sufijados con el club",
    "homónimos 'luis-marquinez' en ['nacional', 'pasto']: ids sufijados con el club",
    "homónimos 'luis-palacios' en ['pereira', 'santafe']: ids sufijados con el club",
    "homónimos 'marlon-balanta' en ['real-cartagena', 'santafe']: ids sufijados con el club"
@@ -247,15 +246,6 @@
    "id": "antonio-simancas"
   },
   {
-   "name": "Eduar Esteban",
-   "team": "alianza",
-   "position": "GK",
-   "shirt_number": 40,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "eduar-esteban"
-  },
-  {
    "name": "Kevin Moreno",
    "team": "alianza",
    "position": "DF",
@@ -308,15 +298,6 @@
    "age": 24,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "jhildrey-lasso"
-  },
-  {
-   "name": "Juan Viveros",
-   "team": "alianza",
-   "position": "DF",
-   "shirt_number": 32,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "juan-viveros"
   },
   {
    "name": "Jair Castillo",
@@ -832,15 +813,6 @@
    "id": "nilzo-ramirez"
   },
   {
-   "name": "Kevin Londoño",
-   "team": "bucaramanga",
-   "position": "FW",
-   "shirt_number": 7,
-   "age": 33,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
-   "id": "kevin-londono-bucaramanga"
-  },
-  {
    "name": "Brandon Caicedo",
    "team": "bucaramanga",
    "position": "FW",
@@ -947,15 +919,6 @@
    "age": 28,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "juan-felipe-castano"
-  },
-  {
-   "name": "Jáider Riquett",
-   "team": "caldas",
-   "position": "DF",
-   "shirt_number": 18,
-   "age": 36,
-   "source": "https://es.wikipedia.org/wiki/Once_Caldas",
-   "id": "jaider-riquett"
   },
   {
    "name": "Daniel Londoño",
@@ -1462,15 +1425,6 @@
    "id": "hernan-lopes"
   },
   {
-   "name": "Jhon Alexander Quiñones",
-   "team": "cucuta",
-   "position": "DF",
-   "shirt_number": 4,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "jhon-alexander-quinones"
-  },
-  {
    "name": "Leison Ochoa",
    "team": "cucuta",
    "position": "DF",
@@ -1540,7 +1494,7 @@
    "shirt_number": 16,
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "kevin-londono-cucuta"
+   "id": "kevin-londono"
   },
   {
    "name": "Dayan Pérez",
@@ -1912,15 +1866,6 @@
    "id": "dewar-victoria"
   },
   {
-   "name": "Facundo Boné",
-   "team": "internacional-bogota",
-   "position": "MF",
-   "shirt_number": 10,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
-   "id": "facundo-bone"
-  },
-  {
    "name": "Fabián Chaverra",
    "team": "internacional-bogota",
    "position": "MF",
@@ -2144,15 +2089,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
    "id": "jannenson-sarmiento"
-  },
-  {
-   "name": "Jesús Rivas",
-   "team": "junior",
-   "position": "MF",
-   "shirt_number": 22,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "jesus-rivas"
   },
   {
    "name": "Guillermo Celis",
@@ -3703,15 +3639,6 @@
    "id": "jaminson-sandoval"
   },
   {
-   "name": "Juan Esteban Ocampo",
-   "team": "quindio",
-   "position": "DF",
-   "shirt_number": 20,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "juan-esteban-ocampo"
-  },
-  {
    "name": "Martín Payares",
    "team": "quindio",
    "position": "DF",
@@ -3737,15 +3664,6 @@
    "age": 24,
    "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
    "id": "jose-preciado"
-  },
-  {
-   "name": "Santiago Orozco",
-   "team": "quindio",
-   "position": "MF",
-   "shirt_number": 6,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "santiago-orozco"
   },
   {
    "name": "Fredy Valencia",
@@ -4369,15 +4287,6 @@
    "id": "neto-volpi"
   },
   {
-   "name": "Gali José Balanta",
-   "team": "tolima",
-   "position": "GK",
-   "shirt_number": 23,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "gali-jose-balanta"
-  },
-  {
    "name": "Juan José Mera",
    "team": "tolima",
    "position": "DF",
@@ -4412,6 +4321,15 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
    "id": "jherson-mosquera"
+  },
+  {
+   "name": "Jhon Quiñones",
+   "team": "tolima",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
+   "id": "jhon-quinones"
   },
   {
    "name": "Cristian Trujillo",
