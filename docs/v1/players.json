@@ -1,11 +1,10 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-22T20:19:29Z",
+  "updated": "2026-12-23T19:53:19Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
-   "homónimos 'luis-marquinez' en ['nacional', 'pasto']: ids sufijados con el club",
    "homónimos 'luis-palacios' en ['pereira', 'santafe']: ids sufijados con el club",
    "homónimos 'marlon-balanta' en ['real-cartagena', 'santafe']: ids sufijados con el club"
   ]
@@ -1128,15 +1127,6 @@
    "id": "juan-ignacio-dinenno"
   },
   {
-   "name": "Emanuel Reynoso",
-   "team": "cali",
-   "position": "MF",
-   "shirt_number": 10,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
-   "id": "emanuel-reynoso"
-  },
-  {
    "name": "José Caldera",
    "team": "cali",
    "position": "DF",
@@ -1695,15 +1685,6 @@
    "id": "sebastian-navarro"
   },
   {
-   "name": "Jhon Velásquez",
-   "team": "fortaleza",
-   "position": "MF",
-   "shirt_number": 10,
-   "age": 31,
-   "source": "https://es.wikipedia.org/wiki/Fortaleza_CEIF",
-   "id": "jhon-velasquez"
-  },
-  {
    "name": "Kevin Balanta",
    "team": "fortaleza",
    "position": "MF",
@@ -1956,13 +1937,13 @@
    "id": "jaime-acosta"
   },
   {
-   "name": "Danny Castro SUB-20",
+   "name": "Danny Castro",
    "team": "junior",
    "position": "GK",
    "shirt_number": null,
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "danny-castro-sub-20"
+   "id": "danny-castro"
   },
   {
    "name": "Edwin Herrera",
@@ -1983,13 +1964,13 @@
    "id": "daniel-rivera"
   },
   {
-   "name": "Carlos Pérez SUB-20",
+   "name": "Carlos Pérez",
    "team": "junior",
    "position": "DF",
    "shirt_number": 16,
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "carlos-perez-sub-20"
+   "id": "carlos-perez"
   },
   {
    "name": "Pablo Ortiz",
@@ -2019,13 +2000,13 @@
    "id": "yeison-suarez"
   },
   {
-   "name": "Daniel Socarrás SUB-20",
+   "name": "Daniel Socarrás",
    "team": "junior",
    "position": "DF",
    "shirt_number": 34,
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "daniel-socarras-sub-20"
+   "id": "daniel-socarras"
   },
   {
    "name": "Jermein Peña",
@@ -2064,13 +2045,13 @@
    "id": "junior-hernandez"
   },
   {
-   "name": "Dilan Villarreal SUB-20",
+   "name": "Dilan Villarreal",
    "team": "junior",
    "position": "MF",
    "shirt_number": 6,
    "age": 18,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "dilan-villarreal-sub-20"
+   "id": "dilan-villarreal"
   },
   {
    "name": "Kevin Pérez",
@@ -2100,13 +2081,13 @@
    "id": "guillermo-celis"
   },
   {
-   "name": "Andrés Shmalbach SUB-20",
+   "name": "Andrés Shmalbach",
    "team": "junior",
    "position": "MF",
    "shirt_number": 38,
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "andres-shmalbach-sub-20"
+   "id": "andres-shmalbach"
   },
   {
    "name": "Fabián Ángel",
@@ -2145,13 +2126,13 @@
    "id": "luis-muriel"
   },
   {
-   "name": "José Munive SUB-20",
+   "name": "José Munive",
    "team": "junior",
    "position": "FW",
    "shirt_number": 15,
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "jose-munive-sub-20"
+   "id": "jose-munive"
   },
   {
    "name": "Joel Canchimbo",
@@ -2431,15 +2412,6 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "simon-romero"
-  },
-  {
-   "name": "Eder Chaux",
-   "team": "medellin",
-   "position": "GK",
-   "shirt_number": 25,
-   "age": 35,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "eder-chaux"
   },
   {
    "name": "Joaquín Varela",
@@ -2752,7 +2724,7 @@
    "team": "millonarios",
    "position": "DF",
    "shirt_number": null,
-   "age": 19,
+   "age": 20,
    "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
    "id": "darwin-cortes"
   },
@@ -2919,15 +2891,6 @@
    "id": "merlin-riascos"
   },
   {
-   "name": "Luis Marquinez",
-   "team": "nacional",
-   "position": "GK",
-   "shirt_number": 25,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
-   "id": "luis-marquinez-nacional"
-  },
-  {
    "name": "Franco Armani",
    "team": "nacional",
    "position": "GK",
@@ -2989,15 +2952,6 @@
    "age": 36,
    "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
    "id": "william-tesillo"
-  },
-  {
-   "name": "Milton Casco",
-   "team": "nacional",
-   "position": "DF",
-   "shirt_number": 20,
-   "age": 38,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
-   "id": "milton-casco"
   },
   {
    "name": "Yeicar Perlaza",
@@ -3144,15 +3098,6 @@
    "id": "alfredo-morelos"
   },
   {
-   "name": "Nico Rodríguez",
-   "team": "nacional",
-   "position": "FW",
-   "shirt_number": 13,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
-   "id": "nico-rodriguez"
-  },
-  {
    "name": "Cristian Arango",
    "team": "nacional",
    "position": "FW",
@@ -3180,15 +3125,6 @@
    "id": "andres-sarmiento"
   },
   {
-   "name": "Kevin Parra",
-   "team": "nacional",
-   "position": "FW",
-   "shirt_number": 30,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
-   "id": "kevin-parra"
-  },
-  {
    "name": "Ian Poveda",
    "team": "nacional",
    "position": "FW",
@@ -3204,7 +3140,7 @@
    "shirt_number": 24,
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
-   "id": "luis-marquinez-pasto"
+   "id": "luis-marquinez"
   },
   {
    "name": "Victor Cabezas",
@@ -3430,15 +3366,6 @@
    "age": 28,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "santiago-aguilar"
-  },
-  {
-   "name": "Richard Renteria",
-   "team": "pereira",
-   "position": "DF",
-   "shirt_number": 17,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
-   "id": "richard-renteria"
   },
   {
    "name": "Jordy Monroy",
@@ -4215,15 +4142,6 @@
    "id": "luis-palacios-santafe"
   },
   {
-   "name": "Nahuel Bustos",
-   "team": "santafe",
-   "position": "FW",
-   "shirt_number": 19,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "nahuel-bustos"
-  },
-  {
    "name": "Emerson Rodríguez",
    "team": "santafe",
    "position": "FW",
@@ -4348,15 +4266,6 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
    "id": "luis-sanchez"
-  },
-  {
-   "name": "Homer Martínez",
-   "team": "tolima",
-   "position": "MF",
-   "shirt_number": 14,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
-   "id": "homer-martinez"
   },
   {
    "name": "Víctor Manuel Reyes",
