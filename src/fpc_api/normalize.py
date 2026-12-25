@@ -56,7 +56,9 @@ ALIASES: dict[str, list[str]] = {
     "universidad": ["universidad nacional", "universidad", "club universidad nacional",
                     "club universidad nacional de colombia"],
     "once-deportivo": ["once deportivo", "once deportivo de manizales"],
-    "boca-cali": ["boca juniors de cali", "boca juniors", "boca de cali", "boca cali"],
+    # Wikipedia renombró el artículo a "Boca Junior de Cali (1937)" (sin la S) el 2026-12-24
+    "boca-cali": ["boca juniors de cali", "boca junior de cali", "boca juniors", "boca junior",
+                  "boca junior de cal", "boca de cali", "boca cali"],
     "valledupar": ["valledupar fc", "valledupar"],
     "real-soacha": ["real soacha cundinamarca", "real soacha", "soacha"],
     "bogota": ["bogota fc", "bogota"],
