@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:47:30Z",
+  "updated": "2026-12-25T04:35:02Z",
   "source": "https://es.wikipedia.org/wiki/Categoría_Primera_A"
  },
  "champions": [
@@ -45,7 +45,7 @@
    "champion": "millonarios",
    "champion_name": "Millonarios",
    "runner_up": "boca-cali",
-   "runner_up_name": "Boca Juniors de Cali",
+   "runner_up_name": "Boca Junior de Cali",
    "score": null,
    "top_scorer": "Alfredo Di Stéfano"
   },
@@ -56,7 +56,7 @@
    "champion": "millonarios",
    "champion_name": "Millonarios",
    "runner_up": "boca-cali",
-   "runner_up_name": "Boca Juniors de Cali",
+   "runner_up_name": "Boca Junior de Cali",
    "score": null,
    "top_scorer": "Alfredo Di Stéfano"
   },

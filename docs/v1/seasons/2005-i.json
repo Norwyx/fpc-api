@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:56Z",
+  "updated": "2026-12-25T04:38:21Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Apertura_2005_(Colombia)"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2005,
   "tournament": "apertura",
   "wikipedia": "Torneo Apertura 2005 (Colombia)",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2005-02-12",
+  "end_date": "2005-06-26",
   "status": "completed"
  },
  "champion": "nacional",

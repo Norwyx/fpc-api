@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:47:30Z",
+  "updated": "2026-12-25T04:35:02Z",
   "source": "https://es.wikipedia.org/wiki/Categoría_Primera_A"
  },
  "teams": [
@@ -189,7 +189,7 @@
    "city": "Bogotá",
    "stadium": "Nemesio Camacho El Campín",
    "capacity": 36340,
-   "founded": 1946,
+   "founded": 1932,
    "colors": {
     "primary": "#0B4EA2",
     "secondary": "#FFFFFF"
@@ -361,7 +361,7 @@
   },
   {
    "id": "boca-cali",
-   "name": "Boca Juniors de Cali",
+   "name": "Boca Junior de Cali",
    "short_name": "Boca Juniors de Cali",
    "city": null,
    "stadium": null,

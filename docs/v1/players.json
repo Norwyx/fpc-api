@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:53:19Z",
+  "updated": "2026-12-25T04:40:39Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -740,15 +740,6 @@
    "id": "jose-ortiz"
   },
   {
-   "name": "Fabián Sambueza",
-   "team": "bucaramanga",
-   "position": "MF",
-   "shirt_number": 10,
-   "age": 38,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
-   "id": "fabian-sambueza"
-  },
-  {
    "name": "Aldair Zárate",
    "team": "bucaramanga",
    "position": "MF",
@@ -927,15 +918,6 @@
    "age": 31,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "daniel-londono"
-  },
-  {
-   "name": "Juan Patiño",
-   "team": "caldas",
-   "position": "DF",
-   "shirt_number": 33,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Once_Caldas",
-   "id": "juan-patino"
   },
   {
    "name": "Hian Rincon",
@@ -1352,15 +1334,6 @@
    "id": "matias-botero"
   },
   {
-   "name": "Carlos Bacca",
-   "team": "cali",
-   "position": "FW",
-   "shirt_number": 70,
-   "age": 40,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
-   "id": "carlos-bacca"
-  },
-  {
    "name": "Santiago Colonia",
    "team": "cali",
    "position": "MF",
@@ -1415,6 +1388,15 @@
    "id": "hernan-lopes"
   },
   {
+   "name": "Santiago Vásquez",
+   "team": "cucuta",
+   "position": "DF",
+   "shirt_number": 15,
+   "age": 16,
+   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
+   "id": "santiago-vasquez"
+  },
+  {
    "name": "Leison Ochoa",
    "team": "cucuta",
    "position": "DF",
@@ -1431,15 +1413,6 @@
    "age": 34,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "mauricio-duarte"
-  },
-  {
-   "name": "Brayan Montaño",
-   "team": "cucuta",
-   "position": "DF",
-   "shirt_number": 30,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "brayan-montano"
   },
   {
    "name": "Víctor Mejía",
@@ -1467,15 +1440,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "diego-ceballos"
-  },
-  {
-   "name": "Santiago Vásquez",
-   "team": "cucuta",
-   "position": "MF",
-   "shirt_number": 15,
-   "age": 16,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "santiago-vasquez"
   },
   {
    "name": "Kevin Londoño",
@@ -1514,15 +1478,6 @@
    "id": "samir-mayo"
   },
   {
-   "name": "Lucas Ríos",
-   "team": "cucuta",
-   "position": "MF",
-   "shirt_number": 29,
-   "age": 28,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "lucas-rios"
-  },
-  {
    "name": "Sebastián Támara",
    "team": "cucuta",
    "position": "MF",
@@ -1539,15 +1494,6 @@
    "age": 31,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "carlos-renteria"
-  },
-  {
-   "name": "Jaime Peralta",
-   "team": "cucuta",
-   "position": "FW",
-   "shirt_number": 9,
-   "age": 21,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "jaime-peralta"
   },
   {
    "name": "Gustavo Torres",
@@ -1955,6 +1901,15 @@
    "id": "edwin-herrera"
   },
   {
+   "name": "Francisco Calvo",
+   "team": "junior",
+   "position": "DF",
+   "shirt_number": 4,
+   "age": 34,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "francisco-calvo"
+  },
+  {
    "name": "Daniel Rivera",
    "team": "junior",
    "position": "DF",
@@ -1971,6 +1926,15 @@
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
    "id": "carlos-perez"
+  },
+  {
+   "name": "Junior Hernández",
+   "team": "junior",
+   "position": "DF",
+   "shirt_number": 19,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "junior-hernandez"
   },
   {
    "name": "Pablo Ortiz",
@@ -2018,31 +1982,13 @@
    "id": "jermein-pena"
   },
   {
-   "name": "Howell Mena",
+   "name": "Juan David Cuesta",
    "team": "junior",
    "position": "DF",
    "shirt_number": null,
-   "age": 25,
+   "age": 29,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "howell-mena"
-  },
-  {
-   "name": "Francisco Calvo",
-   "team": "junior",
-   "position": "DF",
-   "shirt_number": null,
-   "age": 34,
-   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "francisco-calvo"
-  },
-  {
-   "name": "Junior Hernández",
-   "team": "junior",
-   "position": "DF",
-   "shirt_number": null,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "junior-hernandez"
+   "id": "juan-david-cuesta"
   },
   {
    "name": "Dilan Villarreal",
@@ -2052,6 +1998,15 @@
    "age": 18,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
    "id": "dilan-villarreal"
+  },
+  {
+   "name": "Bryan Rovira",
+   "team": "junior",
+   "position": "MF",
+   "shirt_number": 8,
+   "age": 30,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "bryan-rovira"
   },
   {
    "name": "Kevin Pérez",
@@ -2099,13 +2054,13 @@
    "id": "fabian-angel"
   },
   {
-   "name": "Bryan Rovira",
+   "name": "Ewil Murillo",
    "team": "junior",
    "position": "MF",
    "shirt_number": null,
-   "age": 30,
+   "age": 26,
    "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
-   "id": "bryan-rovira"
+   "id": "ewil-murillo"
   },
   {
    "name": "Guillermo Paiva",
@@ -2319,7 +2274,7 @@
    "team": "llaneros",
    "position": "MF",
    "shirt_number": 19,
-   "age": 29,
+   "age": 30,
    "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
    "id": "daniel-mantilla"
   },
@@ -2405,6 +2360,15 @@
    "id": "faber-gil"
   },
   {
+   "name": "Lucas Farías",
+   "team": "llaneros",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 32,
+   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
+   "id": "lucas-farias"
+  },
+  {
    "name": "Simón Romero",
    "team": "medellin",
    "position": "GK",
@@ -2421,15 +2385,6 @@
    "age": 28,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "joaquin-varela"
-  },
-  {
-   "name": "Jhan Mena",
-   "team": "medellin",
-   "position": "DF",
-   "shirt_number": 13,
-   "age": 20,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "jhan-mena"
   },
   {
    "name": "Frank Fabra",
@@ -2612,15 +2567,6 @@
    "id": "andres-davila"
   },
   {
-   "name": "Carlos Lucumí",
-   "team": "medellin",
-   "position": "FW",
-   "shirt_number": 32,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "carlos-lucumi"
-  },
-  {
    "name": "Javier Burrai",
    "team": "millonarios",
    "position": "GK",
@@ -2664,15 +2610,6 @@
    "age": 32,
    "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
    "id": "stiven-barreiro-6"
-  },
-  {
-   "name": "Sergio Mosquera",
-   "team": "millonarios",
-   "position": "DF",
-   "shirt_number": 6,
-   "age": 32,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "sergio-mosquera"
   },
   {
    "name": "Jorge Arias 4.º",
@@ -3314,6 +3251,15 @@
    "id": "anthony-lozano"
   },
   {
+   "name": "\"Juancho\" Victoria",
+   "team": "pasto",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 30,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "juancho-victoria"
+  },
+  {
    "name": "Jorge Martínez",
    "team": "pereira",
    "position": "GK",
@@ -3953,6 +3899,15 @@
    "id": "diego-castillo"
   },
   {
+   "name": "Andres Carreño",
+   "team": "real-cartagena",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 23,
+   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
+   "id": "andres-carreno"
+  },
+  {
    "name": "Andrés Mosquera",
    "team": "santafe",
    "position": "GK",
@@ -4140,6 +4095,15 @@
    "age": 25,
    "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
    "id": "luis-palacios-santafe"
+  },
+  {
+   "name": "Santiago Mosquera",
+   "team": "santafe",
+   "position": "FW",
+   "shirt_number": 23,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
+   "id": "santiago-mosquera"
   },
   {
    "name": "Emerson Rodríguez",

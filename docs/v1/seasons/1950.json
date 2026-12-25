@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:47:43Z",
+  "updated": "2026-12-25T04:35:14Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
  },
  "season": {
@@ -1515,6 +1515,19 @@
    "away": "america",
    "home_goals": 0,
    "away_goals": 0,
+   "penalties": null,
+   "status": "played"
+  },
+  {
+   "id": "1950-regular-r13-cucuta-boca-cali",
+   "stage": "regular",
+   "round": 13,
+   "leg": null,
+   "date": null,
+   "home": "cucuta",
+   "away": "boca-cali",
+   "home_goals": 2,
+   "away_goals": 5,
    "penalties": null,
    "status": "played"
   },

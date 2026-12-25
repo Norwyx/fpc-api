@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:34Z",
+  "updated": "2026-12-25T04:38:00Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1996-97"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 1996,
   "tournament": "liga",
   "wikipedia": "Campeonato colombiano 1996-97",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "1996-09-08",
+  "end_date": "1997-12-21",
   "status": "completed"
  },
  "champion": "america",

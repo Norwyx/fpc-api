@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:23Z",
+  "updated": "2026-12-25T04:37:50Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1999"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 1999,
   "tournament": "liga",
   "wikipedia": "Campeonato colombiano 1999",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "1999-02-07",
+  "end_date": "1999-12-19",
   "status": "completed"
  },
  "champion": "nacional",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:51:42Z",
+  "updated": "2026-12-25T04:39:07Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Apertura_2012_(Colombia)"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2012,
   "tournament": "apertura",
   "wikipedia": "Torneo Apertura 2012 (Colombia)",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2012-01-27",
+  "end_date": "2012-07-15",
   "status": "completed"
  },
  "champion": "santafe",

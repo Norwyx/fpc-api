@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:44Z",
+  "updated": "2026-12-25T04:38:10Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Apertura_2003_(Colombia)"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2003,
   "tournament": "apertura",
   "wikipedia": "Torneo Apertura 2003 (Colombia)",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2003-02-02",
+  "end_date": "2003-06-08",
   "status": "completed"
  },
  "champion": "caldas",

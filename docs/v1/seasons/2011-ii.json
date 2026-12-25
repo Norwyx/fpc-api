@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:51:38Z",
+  "updated": "2026-12-25T04:39:03Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Finalización_2011_(Colombia)"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2011,
   "tournament": "finalizacion",
   "wikipedia": "Torneo Finalización 2011 (Colombia)",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2011-08-26",
+  "end_date": "2011-12-21",
   "status": "completed"
  },
  "champion": "junior",

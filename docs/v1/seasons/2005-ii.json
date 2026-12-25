@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:59Z",
+  "updated": "2026-12-25T04:38:24Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Finalización_2005_(Colombia)"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2005,
   "tournament": "finalizacion",
   "wikipedia": "Torneo Finalización 2005 (Colombia)",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2005-07-10",
+  "end_date": "2005-12-18",
   "status": "completed"
  },
  "champion": "cali",

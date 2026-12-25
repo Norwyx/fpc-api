@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:53:19Z",
+  "updated": "2026-12-25T04:40:39Z",
   "name": "FPC API",
   "description": "API pública de datos del fútbol profesional colombiano (Categoría Primera A)",
   "license": "MIT (código) · CC BY-SA 4.0 (datos, de Wikipedia)"
@@ -31,7 +31,7 @@
    "tournament": "liga",
    "status": "completed",
    "champion": "caldas",
-   "n_matches": 238,
+   "n_matches": 239,
    "url": "/v1/seasons/1950.json"
   },
   {

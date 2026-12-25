@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:49:57Z",
+  "updated": "2026-12-25T04:37:24Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1988"
  },
  "season": {
@@ -10,7 +10,7 @@
   "tournament": "liga",
   "wikipedia": "Campeonato colombiano 1988",
   "start_date": "1988-02-03",
-  "end_date": "1988-12-12",
+  "end_date": "1988-12-18",
   "status": "completed"
  },
  "champion": "millonarios",

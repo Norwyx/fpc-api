@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:45Z",
+  "updated": "2026-12-25T04:38:11Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Finalización_2003_(Colombia)"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2003,
   "tournament": "finalizacion",
   "wikipedia": "Torneo Finalización 2003 (Colombia)",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2003-07-13",
+  "end_date": "2003-12-21",
   "status": "completed"
  },
  "champion": "tolima",

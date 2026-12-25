@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:51:19Z",
+  "updated": "2026-12-25T04:38:44Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Finalización_2008_(Colombia)"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2008,
   "tournament": "finalizacion",
   "wikipedia": "Torneo Finalización 2008 (Colombia)",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2008-07-19",
+  "end_date": "2008-12-21",
   "status": "completed"
  },
  "champion": "america",

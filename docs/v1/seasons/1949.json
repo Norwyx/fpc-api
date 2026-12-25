@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:47:40Z",
+  "updated": "2026-12-25T04:35:10Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
  },
  "season": {
@@ -1335,6 +1335,19 @@
    "status": "played"
   },
   {
+   "id": "1949-regular-r13-boca-cali-nacional",
+   "stage": "regular",
+   "round": 13,
+   "leg": null,
+   "date": "1949-07-30",
+   "home": "boca-cali",
+   "away": "nacional",
+   "home_goals": 1,
+   "away_goals": 0,
+   "penalties": null,
+   "status": "played"
+  },
+  {
    "id": "1949-regular-r13-bucaramanga-america",
    "stage": "regular",
    "round": 13,
@@ -2479,6 +2492,19 @@
    "status": "played"
   },
   {
+   "id": "1949-regular-r26-nacional-boca-cali",
+   "stage": "regular",
+   "round": 26,
+   "leg": null,
+   "date": null,
+   "home": "nacional",
+   "away": "boca-cali",
+   "home_goals": 2,
+   "away_goals": 2,
+   "penalties": null,
+   "status": "played"
+  },
+  {
    "id": "1949-regular-r26-america-bucaramanga",
    "stage": "regular",
    "round": 26,
@@ -2552,32 +2578,6 @@
    "home": "millonarios",
    "away": "cali",
    "home_goals": 3,
-   "away_goals": 2,
-   "penalties": null,
-   "status": "played"
-  },
-  {
-   "id": "1949-regular-boca-cali-nacional",
-   "stage": "regular",
-   "round": null,
-   "leg": null,
-   "date": null,
-   "home": "boca-cali",
-   "away": "nacional",
-   "home_goals": 1,
-   "away_goals": 0,
-   "penalties": null,
-   "status": "played"
-  },
-  {
-   "id": "1949-regular-nacional-boca-cali",
-   "stage": "regular",
-   "round": null,
-   "leg": null,
-   "date": null,
-   "home": "nacional",
-   "away": "boca-cali",
-   "home_goals": 2,
    "away_goals": 2,
    "penalties": null,
    "status": "played"

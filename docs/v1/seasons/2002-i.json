@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:37Z",
+  "updated": "2026-12-25T04:38:04Z",
   "source": "https://es.wikipedia.org/wiki/Torneo_Apertura_2002_(Colombia)"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2002,
   "tournament": "apertura",
   "wikipedia": "Torneo Apertura 2002 (Colombia)",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2002-02-03",
+  "end_date": "2002-06-19",
   "status": "completed"
  },
  "champion": "america",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:26Z",
+  "updated": "2026-12-25T04:37:53Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_2000"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 2000,
   "tournament": "liga",
   "wikipedia": "Campeonato colombiano 2000",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "2000-02-12",
+  "end_date": "2000-12-17",
   "status": "completed"
  },
  "champion": "america",

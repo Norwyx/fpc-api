@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:19Z",
+  "updated": "2026-12-25T04:37:46Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1998"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 1998,
   "tournament": "liga",
   "wikipedia": "Campeonato colombiano 1998",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "1998-02-01",
+  "end_date": "1998-12-20",
   "status": "completed"
  },
  "champion": "cali",

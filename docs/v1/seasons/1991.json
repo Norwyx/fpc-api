@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T19:50:06Z",
+  "updated": "2026-12-25T04:37:34Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1991"
  },
  "season": {
@@ -9,8 +9,8 @@
   "year": 1991,
   "tournament": "liga",
   "wikipedia": "Campeonato colombiano 1991",
-  "start_date": null,
-  "end_date": null,
+  "start_date": "1991-02-24",
+  "end_date": "1991-12-18",
   "status": "completed"
  },
  "champion": "nacional",
