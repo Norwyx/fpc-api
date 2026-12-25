@@ -50,7 +50,8 @@ def test_csv_roundtrip(tmp_path=None):
         back = list(csv.DictReader(p.open(encoding="utf-8")))
         assert len(back) == len(rows)
         assert back[0]["season_id"] == "1948"
-        assert back[-1]["season_id"] == "2026-i"
+        # orden y contenido preservados (el último campeón cambia con cada temporada)
+        assert [r["season_id"] for r in back] == [r["season_id"] for r in rows]
         # UTF-8 intacto
         assert any("é" in r["champion_name"] or "í" in r["champion_name"] for r in back)
 
