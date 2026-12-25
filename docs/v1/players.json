@@ -1,12 +1,11 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-25T04:40:39Z",
+  "updated": "2026-12-25T19:40:33Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
-   "homónimos 'luis-palacios' en ['pereira', 'santafe']: ids sufijados con el club",
-   "homónimos 'marlon-balanta' en ['real-cartagena', 'santafe']: ids sufijados con el club"
+   "homónimos 'luis-palacios' en ['pereira', 'santafe']: ids sufijados con el club"
   ]
  },
  "players": [
@@ -1415,15 +1414,6 @@
    "id": "mauricio-duarte"
   },
   {
-   "name": "Víctor Mejía",
-   "team": "cucuta",
-   "position": "MF",
-   "shirt_number": 5,
-   "age": 33,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "victor-mejia"
-  },
-  {
    "name": "Jader Manyoma",
    "team": "cucuta",
    "position": "MF",
@@ -1442,15 +1432,6 @@
    "id": "diego-ceballos"
   },
   {
-   "name": "Kevin Londoño",
-   "team": "cucuta",
-   "position": "MF",
-   "shirt_number": 16,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "kevin-londono"
-  },
-  {
    "name": "Dayan Pérez",
    "team": "cucuta",
    "position": "MF",
@@ -1467,24 +1448,6 @@
    "age": 23,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "marlon-carabali"
-  },
-  {
-   "name": "Samir Mayo",
-   "team": "cucuta",
-   "position": "MF",
-   "shirt_number": 23,
-   "age": 23,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "samir-mayo"
-  },
-  {
-   "name": "Sebastián Támara",
-   "team": "cucuta",
-   "position": "MF",
-   "shirt_number": 33,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "sebastian-tamara"
   },
   {
    "name": "Carlos Rentería",
@@ -1512,15 +1475,6 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "breyner-rodriguez"
-  },
-  {
-   "name": "Jesús Díaz",
-   "team": "cucuta",
-   "position": "FW",
-   "shirt_number": 31,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "jesus-diaz"
   },
   {
    "name": "Jonathan Agudelo",
@@ -2223,6 +2177,15 @@
    "age": 30,
    "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
    "id": "geovan-montes"
+  },
+  {
+   "name": "Yilmar Celedón",
+   "team": "llaneros",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
+   "id": "yilmar-celedon"
   },
   {
    "name": "Eyder Restrepo",
@@ -3755,15 +3718,6 @@
    "id": "cristian-graciano"
   },
   {
-   "name": "Marlon Balanta",
-   "team": "real-cartagena",
-   "position": "DF",
-   "shirt_number": 33,
-   "age": 20,
-   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
-   "id": "marlon-balanta-real-cartagena"
-  },
-  {
    "name": "Jheison Solarte",
    "team": "real-cartagena",
    "position": "MF",
@@ -4121,7 +4075,7 @@
    "shirt_number": 34,
    "age": 18,
    "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "marlon-balanta-santafe"
+   "id": "marlon-balanta"
   },
   {
    "name": "Cristhian Portocarrero",
