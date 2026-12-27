@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-26T18:39:27Z",
+  "updated": "2026-12-27T18:43:34Z",
   "source": "https://es.wikipedia.org/wiki/Categoría_Primera_A"
  },
  "teams": [
@@ -189,7 +189,7 @@
    "city": "Bogotá",
    "stadium": "Nemesio Camacho El Campín",
    "capacity": 36340,
-   "founded": 1932,
+   "founded": 1946,
    "colors": {
     "primary": "#0B4EA2",
     "secondary": "#FFFFFF"

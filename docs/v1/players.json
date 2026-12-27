@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-26T18:45:05Z",
+  "updated": "2026-12-27T18:48:25Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -476,6 +476,15 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/América_de_Cali",
    "id": "marcos-mina"
+  },
+  {
+   "name": "Brayan Correa",
+   "team": "america",
+   "position": "DF",
+   "shirt_number": 16,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/América_de_Cali",
+   "id": "brayan-correa"
   },
   {
    "name": "Nicolás Hernández",
@@ -1729,6 +1738,15 @@
    "id": "agustin-irazoque"
   },
   {
+   "name": "Joao Abonía",
+   "team": "internacional-bogota",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
+   "id": "joao-abonia"
+  },
+  {
    "name": "Larry Vásquez",
    "team": "internacional-bogota",
    "position": "MF",
@@ -2168,6 +2186,24 @@
    "age": 28,
    "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
    "id": "santiago-norena"
+  },
+  {
+   "name": "Jáider Riquett",
+   "team": "llaneros",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 36,
+   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
+   "id": "jaider-riquett"
+  },
+  {
+   "name": "Fainer Torijano",
+   "team": "llaneros",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 38,
+   "source": "https://es.wikipedia.org/wiki/Club_Llaneros",
+   "id": "fainer-torijano"
   },
   {
    "name": "Geovan Montes",
@@ -3725,15 +3761,6 @@
    "age": 25,
    "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
    "id": "jheison-solarte"
-  },
-  {
-   "name": "Luis Guevara",
-   "team": "real-cartagena",
-   "position": "MF",
-   "shirt_number": 8,
-   "age": 25,
-   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
-   "id": "luis-guevara"
   },
   {
    "name": "Jhonatan Ríos",

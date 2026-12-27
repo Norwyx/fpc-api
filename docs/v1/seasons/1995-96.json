@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-26T18:42:21Z",
+  "updated": "2026-12-27T18:46:06Z",
   "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1995-96"
  },
  "season": {
@@ -10,7 +10,7 @@
   "tournament": "liga",
   "wikipedia": "Campeonato colombiano 1995-96",
   "start_date": "1995-08-20",
-  "end_date": "1996-06-20",
+  "end_date": "1996-07-14",
   "status": "completed"
  },
  "champion": "cali",
