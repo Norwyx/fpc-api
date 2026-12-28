@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-27T18:48:25Z",
+  "updated": "2026-12-28T23:47:02Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -725,7 +725,7 @@
    "team": "bucaramanga",
    "position": "DF",
    "shirt_number": 18,
-   "age": 18,
+   "age": 19,
    "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
    "id": "emmanuel-largacha"
   },
@@ -1378,15 +1378,6 @@
    "id": "federico-abadia"
   },
   {
-   "name": "Diego Muñoz Martínez",
-   "team": "cucuta",
-   "position": "GK",
-   "shirt_number": null,
-   "age": 18,
-   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
-   "id": "diego-munoz-martinez"
-  },
-  {
    "name": "Hernán Lopes",
    "team": "cucuta",
    "position": "DF",
@@ -1421,6 +1412,15 @@
    "age": 34,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "mauricio-duarte"
+  },
+  {
+   "name": "Tobias Sánchez",
+   "team": "cucuta",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 19,
+   "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
+   "id": "tobias-sanchez"
   },
   {
    "name": "Jader Manyoma",
@@ -1799,6 +1799,15 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
    "id": "ruben-manjarres"
+  },
+  {
+   "name": "Jhon Vásquez",
+   "team": "internacional-bogota",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 31,
+   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
+   "id": "jhon-vasquez"
   },
   {
    "name": "Fabricio Sanguinetti",
@@ -2422,6 +2431,15 @@
    "id": "hayen-palacios"
   },
   {
+   "name": "Eddie Mina",
+   "team": "medellin",
+   "position": "DF",
+   "shirt_number": 33,
+   "age": 18,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
+   "id": "eddie-mina"
+  },
+  {
    "name": "Luis Escorcia",
    "team": "medellin",
    "position": "DF",
@@ -2521,6 +2539,15 @@
    "id": "juan-jose-cordoba"
   },
   {
+   "name": "Jaime Alvarado",
+   "team": "medellin",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
+   "id": "jaime-alvarado"
+  },
+  {
    "name": "Jeison Medina",
    "team": "medellin",
    "position": "FW",
@@ -2564,6 +2591,15 @@
    "age": 19,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "andres-davila"
+  },
+  {
+   "name": "Luis Sandoval",
+   "team": "medellin",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
+   "id": "luis-sandoval"
   },
   {
    "name": "Javier Burrai",
@@ -4148,6 +4184,15 @@
    "age": 34,
    "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
    "id": "neto-volpi"
+  },
+  {
+   "name": "Gali José Balanta",
+   "team": "tolima",
+   "position": "GK",
+   "shirt_number": null,
+   "age": 24,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
+   "id": "gali-jose-balanta"
   },
   {
    "name": "Juan José Mera",
