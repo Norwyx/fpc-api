@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-28T23:47:02Z",
+  "updated": "2026-12-29T21:11:02Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -244,15 +244,6 @@
    "id": "antonio-simancas"
   },
   {
-   "name": "Kevin Moreno",
-   "team": "alianza",
-   "position": "DF",
-   "shirt_number": 3,
-   "age": 26,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "kevin-moreno"
-  },
-  {
    "name": "Kevin Aponzá",
    "team": "alianza",
    "position": "DF",
@@ -361,6 +352,15 @@
    "id": "leyner-palacios"
   },
   {
+   "name": "Valentín Amoroso",
+   "team": "alianza",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
+   "id": "valentin-amoroso"
+  },
+  {
    "name": "Jesús Muñoz",
    "team": "alianza",
    "position": "FW",
@@ -368,15 +368,6 @@
    "age": 24,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "jesus-munoz"
-  },
-  {
-   "name": "Cristian Vergara",
-   "team": "alianza",
-   "position": "FW",
-   "shirt_number": 15,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "cristian-vergara"
   },
   {
    "name": "Felipe Pardo",
@@ -476,15 +467,6 @@
    "age": 27,
    "source": "https://es.wikipedia.org/wiki/América_de_Cali",
    "id": "marcos-mina"
-  },
-  {
-   "name": "Brayan Correa",
-   "team": "america",
-   "position": "DF",
-   "shirt_number": 16,
-   "age": 22,
-   "source": "https://es.wikipedia.org/wiki/América_de_Cali",
-   "id": "brayan-correa"
   },
   {
    "name": "Nicolás Hernández",
@@ -622,6 +604,15 @@
    "id": "edson-tortolero"
   },
   {
+   "name": "Joel Romero",
+   "team": "america",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/América_de_Cali",
+   "id": "joel-romero"
+  },
+  {
    "name": "Daniel Valencia",
    "team": "america",
    "position": "FW",
@@ -665,6 +656,15 @@
    "age": 21,
    "source": "https://es.wikipedia.org/wiki/América_de_Cali",
    "id": "jhon-tilman-palacios"
+  },
+  {
+   "name": "Yojan Garcés",
+   "team": "america",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/América_de_Cali",
+   "id": "yojan-garces"
   },
   {
    "name": "Diego Novoa",
@@ -1738,6 +1738,15 @@
    "id": "agustin-irazoque"
   },
   {
+   "name": "Nicolás Gil",
+   "team": "internacional-bogota",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
+   "id": "nicolas-gil"
+  },
+  {
    "name": "Joao Abonía",
    "team": "internacional-bogota",
    "position": "DF",
@@ -2449,6 +2458,15 @@
    "id": "luis-escorcia"
   },
   {
+   "name": "Matías de los Santos",
+   "team": "medellin",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 34,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
+   "id": "matias-de-los-santos"
+  },
+  {
    "name": "Didier Moreno",
    "team": "medellin",
    "position": "MF",
@@ -2507,7 +2525,7 @@
    "team": "medellin",
    "position": "MF",
    "shirt_number": 17,
-   "age": 17,
+   "age": 18,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "geronimo-mancilla"
   },
@@ -3241,6 +3259,15 @@
    "id": "mateo-santamaria"
   },
   {
+   "name": "Matías Núñez",
+   "team": "pasto",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "matias-nunez"
+  },
+  {
    "name": "Frank Castañeda",
    "team": "pasto",
    "position": "MF",
@@ -3626,15 +3653,6 @@
    "age": 34,
    "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
    "id": "jhonier-viveros"
-  },
-  {
-   "name": "Juan Sebastián Ramírez",
-   "team": "quindio",
-   "position": "MF",
-   "shirt_number": 18,
-   "age": 21,
-   "source": "https://es.wikipedia.org/wiki/Deportes_Quindío",
-   "id": "juan-sebastian-ramirez"
   },
   {
    "name": "Andrés Tello",
