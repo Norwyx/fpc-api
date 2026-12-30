@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-29T21:11:02Z",
+  "updated": "2026-12-30T20:40:34Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -44,15 +44,6 @@
    "age": 37,
    "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
    "id": "john-garcia"
-  },
-  {
-   "name": "Jhon Ontaneda",
-   "team": "aguilas",
-   "position": "DF",
-   "shirt_number": 3,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
-   "id": "jhon-ontaneda"
   },
   {
    "name": "Andrés Mosquera Guardia",
@@ -244,6 +235,15 @@
    "id": "antonio-simancas"
   },
   {
+   "name": "Christian Martínez",
+   "team": "alianza",
+   "position": "GK",
+   "shirt_number": null,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
+   "id": "christian-martinez"
+  },
+  {
    "name": "Kevin Aponzá",
    "team": "alianza",
    "position": "DF",
@@ -392,7 +392,7 @@
    "team": "alianza",
    "position": "FW",
    "shirt_number": 28,
-   "age": 19,
+   "age": 20,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "jeison-osorio"
   },
@@ -422,6 +422,15 @@
    "age": 21,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "sebastian-ramirez"
+  },
+  {
+   "name": "Bayron Garcés",
+   "team": "alianza",
+   "position": "FW",
+   "shirt_number": null,
+   "age": 33,
+   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
+   "id": "bayron-garces"
   },
   {
    "name": "Juan Pablo Montoya",
@@ -1693,6 +1702,15 @@
    "id": "kevin-catano"
   },
   {
+   "name": "Bruno Galván",
+   "team": "internacional-bogota",
+   "position": "GK",
+   "shirt_number": null,
+   "age": 32,
+   "source": "https://es.wikipedia.org/wiki/Internacional_de_Bogotá",
+   "id": "bruno-galvan"
+  },
+  {
    "name": "Carlos Vivas",
    "team": "internacional-bogota",
    "position": "DF",
@@ -2053,6 +2071,15 @@
    "id": "ewil-murillo"
   },
   {
+   "name": "Juan Torres",
+   "team": "junior",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 22,
+   "source": "https://es.wikipedia.org/wiki/Junior_de_Barranquilla",
+   "id": "juan-torres"
+  },
+  {
    "name": "Guillermo Paiva",
    "team": "junior",
    "position": "FW",
@@ -2393,6 +2420,15 @@
    "age": 20,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
    "id": "simon-romero"
+  },
+  {
+   "name": "Deimer Longas",
+   "team": "medellin",
+   "position": "GK",
+   "shirt_number": null,
+   "age": 19,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
+   "id": "deimer-longas"
   },
   {
    "name": "Joaquín Varela",
@@ -2899,6 +2935,15 @@
    "id": "edimer-zea"
   },
   {
+   "name": "Wuilker Fariñez",
+   "team": "nacional",
+   "position": "GK",
+   "shirt_number": null,
+   "age": 28,
+   "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
+   "id": "wuilker-farinez"
+  },
+  {
    "name": "Néider Parra",
    "team": "nacional",
    "position": "DF",
@@ -2926,15 +2971,6 @@
    "id": "andres-felipe-roman"
   },
   {
-   "name": "Andrés Reyes",
-   "team": "nacional",
-   "position": "DF",
-   "shirt_number": 15,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
-   "id": "andres-reyes"
-  },
-  {
    "name": "William Tesillo",
    "team": "nacional",
    "position": "DF",
@@ -2960,6 +2996,15 @@
    "age": 23,
    "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
    "id": "samuel-velasquez"
+  },
+  {
+   "name": "Hervin Goyes",
+   "team": "nacional",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 20,
+   "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
+   "id": "hervin-goyes"
   },
   {
    "name": "Mateus Uribe",
@@ -3758,7 +3803,7 @@
    "team": "real-cartagena",
    "position": "DF",
    "shirt_number": 15,
-   "age": 31,
+   "age": 32,
    "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
    "id": "cristian-florez"
   },
@@ -3770,15 +3815,6 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
    "id": "joiner-moreno"
-  },
-  {
-   "name": "Ronaldo Lora",
-   "team": "real-cartagena",
-   "position": "DF",
-   "shirt_number": 23,
-   "age": 29,
-   "source": "https://es.wikipedia.org/wiki/Real_Cartagena",
-   "id": "ronaldo-lora"
   },
   {
    "name": "Guillermo Tegüe",
@@ -4087,15 +4123,6 @@
    "id": "daniel-torres"
   },
   {
-   "name": "Maximiliano Lovera",
-   "team": "santafe",
-   "position": "MF",
-   "shirt_number": 17,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
-   "id": "maximiliano-lovera"
-  },
-  {
    "name": "Andrés Amaya",
    "team": "santafe",
    "position": "MF",
@@ -4103,6 +4130,15 @@
    "age": 25,
    "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
    "id": "andres-amaya"
+  },
+  {
+   "name": "Rodrigo Saravia",
+   "team": "santafe",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
+   "id": "rodrigo-saravia"
   },
   {
    "name": "Omar Fernández",
@@ -4274,6 +4310,15 @@
    "age": 26,
    "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
    "id": "luis-sanchez"
+  },
+  {
+   "name": "Homer Martínez",
+   "team": "tolima",
+   "position": "MF",
+   "shirt_number": 14,
+   "age": 29,
+   "source": "https://es.wikipedia.org/wiki/Deportes_Tolima",
+   "id": "homer-martinez"
   },
   {
    "name": "Víctor Manuel Reyes",
