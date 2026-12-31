@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-30T20:40:34Z",
+  "updated": "2026-12-31T20:52:28Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -95,7 +95,7 @@
    "team": "aguilas",
    "position": "DF",
    "shirt_number": 32,
-   "age": 21,
+   "age": 22,
    "source": "https://es.wikipedia.org/wiki/Águilas_Doradas",
    "id": "javier-mena"
   },
@@ -289,6 +289,33 @@
    "id": "jhildrey-lasso"
   },
   {
+   "name": "Álex Moreno",
+   "team": "alianza",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 24,
+   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
+   "id": "alex-moreno"
+  },
+  {
+   "name": "Onel Acosta",
+   "team": "alianza",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 26,
+   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
+   "id": "onel-acosta"
+  },
+  {
+   "name": "Eber Moreno",
+   "team": "alianza",
+   "position": "DF",
+   "shirt_number": null,
+   "age": 24,
+   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
+   "id": "eber-moreno"
+  },
+  {
    "name": "Jair Castillo",
    "team": "alianza",
    "position": "MF",
@@ -332,15 +359,6 @@
    "age": 29,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "fabian-cantillo"
-  },
-  {
-   "name": "Josy Pérez",
-   "team": "alianza",
-   "position": "MF",
-   "shirt_number": 25,
-   "age": 27,
-   "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
-   "id": "josy-perez"
   },
   {
    "name": "Leyner Palacios",
@@ -1216,15 +1234,6 @@
    "id": "kalazan-suarez"
   },
   {
-   "name": "Juan José Tello",
-   "team": "cali",
-   "position": "DF",
-   "shirt_number": 26,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
-   "id": "juan-jose-tello"
-  },
-  {
    "name": "Fabián Viáfara",
    "team": "cali",
    "position": "DF",
@@ -1445,7 +1454,7 @@
    "team": "cucuta",
    "position": "MF",
    "shirt_number": 8,
-   "age": 27,
+   "age": 28,
    "source": "https://es.wikipedia.org/wiki/Cúcuta_Deportivo",
    "id": "diego-ceballos"
   },
@@ -2728,15 +2737,6 @@
    "id": "andres-llinas-3"
   },
   {
-   "name": "Álex Moreno",
-   "team": "millonarios",
-   "position": "DF",
-   "shirt_number": 29,
-   "age": 24,
-   "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
-   "id": "alex-moreno"
-  },
-  {
    "name": "Jhomier Guerrero",
    "team": "millonarios",
    "position": "DF",
@@ -3043,15 +3043,6 @@
    "id": "juan-rengifo"
   },
   {
-   "name": "Jorman Campuzano",
-   "team": "nacional",
-   "position": "MF",
-   "shirt_number": 21,
-   "age": 30,
-   "source": "https://es.wikipedia.org/wiki/Atlético_Nacional",
-   "id": "jorman-campuzano"
-  },
-  {
    "name": "Elías Cabrera",
    "team": "nacional",
    "position": "MF",
@@ -3322,6 +3313,15 @@
    "id": "frank-castaneda"
   },
   {
+   "name": "Cristian Cañozales",
+   "team": "pasto",
+   "position": "MF",
+   "shirt_number": null,
+   "age": 27,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
+   "id": "cristian-canozales"
+  },
+  {
    "name": "Patrick Preciado",
    "team": "pasto",
    "position": "FW",
@@ -3455,15 +3455,6 @@
    "age": 22,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "nicolas-rengifo"
-  },
-  {
-   "name": "Jorge Bermúdez",
-   "team": "pereira",
-   "position": "MF",
-   "shirt_number": 5,
-   "age": 25,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
-   "id": "jorge-bermudez"
   },
   {
    "name": "Felipe Mosquera",
