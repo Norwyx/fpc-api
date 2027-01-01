@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-31T20:52:28Z",
+  "updated": "2027-01-01T21:15:46Z",
   "source": "es.wikipedia.org (secciones 'Plantilla' de cada club)",
   "warnings": [
    "homónimos 'kevin-balanta' en ['fortaleza', 'santafe']: ids sufijados con el club",
@@ -230,7 +230,7 @@
    "team": "alianza",
    "position": "GK",
    "shirt_number": 13,
-   "age": 19,
+   "age": 20,
    "source": "https://es.wikipedia.org/wiki/Alianza_Valledupar",
    "id": "antonio-simancas"
   },
@@ -716,7 +716,7 @@
    "team": "bucaramanga",
    "position": "GK",
    "shirt_number": 25,
-   "age": 28,
+   "age": 29,
    "source": "https://es.wikipedia.org/wiki/Atlético_Bucaramanga",
    "id": "cristopher-fiermarin"
   },
@@ -950,7 +950,7 @@
    "team": "caldas",
    "position": "DF",
    "shirt_number": 30,
-   "age": 31,
+   "age": 32,
    "source": "https://es.wikipedia.org/wiki/Once_Caldas",
    "id": "daniel-londono"
   },
@@ -1234,6 +1234,15 @@
    "id": "kalazan-suarez"
   },
   {
+   "name": "Juan José Tello",
+   "team": "cali",
+   "position": "DF",
+   "shirt_number": 26,
+   "age": 24,
+   "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
+   "id": "juan-jose-tello"
+  },
+  {
    "name": "Fabián Viáfara",
    "team": "cali",
    "position": "DF",
@@ -1256,7 +1265,7 @@
    "team": "cali",
    "position": "FW",
    "shirt_number": 29,
-   "age": 18,
+   "age": 19,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
    "id": "kevin-suarez"
   },
@@ -1301,7 +1310,7 @@
    "team": "cali",
    "position": "MF",
    "shirt_number": 36,
-   "age": 18,
+   "age": 19,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
    "id": "miguel-correa"
   },
@@ -1355,7 +1364,7 @@
    "team": "cali",
    "position": "DF",
    "shirt_number": 45,
-   "age": 18,
+   "age": 19,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Cali",
    "id": "matias-botero"
   },
@@ -2620,15 +2629,6 @@
    "id": "jeison-medina"
   },
   {
-   "name": "Yony González",
-   "team": "medellin",
-   "position": "FW",
-   "shirt_number": 11,
-   "age": 32,
-   "source": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medellín",
-   "id": "yony-gonzalez"
-  },
-  {
    "name": "Jackson Martínez",
    "team": "medellin",
    "position": "FW",
@@ -2696,7 +2696,7 @@
    "team": "millonarios",
    "position": "DF",
    "shirt_number": 3,
-   "age": 20,
+   "age": 21,
    "source": "https://es.wikipedia.org/wiki/Millonarios_Fútbol_Club",
    "id": "samuel-martin"
   },
@@ -3371,7 +3371,7 @@
    "team": "pereira",
    "position": "GK",
    "shirt_number": 1,
-   "age": 19,
+   "age": 20,
    "source": "https://es.wikipedia.org/wiki/Deportivo_Pereira",
    "id": "jorge-martinez"
   },
